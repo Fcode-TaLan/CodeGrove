@@ -40,3 +40,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "code_grove"
+
+include(":app")
