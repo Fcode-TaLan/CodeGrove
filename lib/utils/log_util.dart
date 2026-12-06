@@ -1,0 +1,207 @@
+/*
+ * @Author: cubevlmu khfahqp@gmail.com
+ * @LastEditors: cubevlmu khfahqp@gmail.com
+ * Copyright (c) 2026 by FlybirdGames, All Rights Reserved. 
+ */
+
+import 'dart:io';
+import 'dart:async';
+import 'package:logger/logger.dart';
+import 'package:path_provider/path_provider.dart';
+import 'package:share_plus/share_plus.dart';
+
+class LogUtil {
+  static late Logger _logger;
+  static late File _logFile;
+  static late Directory _logDir;
+  static late FileOutput _fileOutput;
+
+  static const int _maxKeepDays = 30;
+
+  // Logger external apis
+  static void info(String str) => _logger.i(str);
+  static void debug(String str) => _logger.d(str);
+  static void warn(String str) => _logger.w(str);
+  static void error(String str) => _logger.e(str);
+  static void trace(String str) => _logger.t(str);
+
+  static void warnE(String str, Object? e, StackTrace? t) =>
+      _logger.w(str, error: e, stackTrace: t);
+
+  static void errorE(String str, Object? e, StackTrace? t) =>
+      _logger.e(str, error: e, stackTrace: t);
+
+  static void traceE(String str, Object? e, StackTrace? t) =>
+      _logger.t(str, error: e, stackTrace: t);
+
+  // Logger init function
+  static Future<void> init() async {
+    final dir = await getApplicationSupportDirectory();
+    _logDir = Directory('${dir.path}/logs');
+    if (!_logDir.existsSync()) {
+      await _logDir.create(recursive: true);
+    }
+
+    _logFile = File('${_logDir.path}/${_todayFileName()}');
+    if (!_logFile.existsSync()) {
+      await _logFile.create();
+    }
+
+    _fileOutput = FileOutput(_logFile);
+    _logger = Logger(
+      filter: _AlwaysLogFilter(),
+      printer: FileLogPrinter(),
+      output: MultiOutput([ConsoleOutput(), _fileOutput]),
+    );
+
+    _logger.i('Logger initialized at ${_logFile.path}');
+    unawaited(_cleanOldLogsAsync());
+  }
+
+  // Share util
+  static Future<void> shareLog({DateTime? day}) async {
+    final file = day == null
+        ? _logFile
+        : File('${_logDir.path}/${_fileNameByDate(day)}');
+
+    if (!file.existsSync()) return;
+
+    // 分享的是今天正在写入的文件时，先把队列中的日志落盘。
+    if (file.path == _logFile.path) {
+      await _fileOutput.flushPending();
+    }
+
+    await Share.shareXFiles([XFile(file.path)], text: 'AppLogs');
+  }
+
+  static File get logFile => _logFile;
+
+  static Future<void> clearLogs() async {
+    if (!await _logDir.exists()) return;
+    // 清空前先让队列落盘，避免清空后被残留的写入重新填入旧内容。
+    await _fileOutput.flushPending();
+    await for (final entity in _logDir.list(followLinks: false)) {
+      if (entity is! File) continue;
+      try {
+        if (entity.path == _logFile.path) {
+          await entity.writeAsString('', flush: true);
+        } else {
+          await entity.delete();
+        }
+      } catch (_) {}
+    }
+  }
+
+  // Build log file's name.
+  static String _todayFileName() {
+    return _fileNameByDate(DateTime.now());
+  }
+
+  static String _fileNameByDate(DateTime date) {
+    return 'log_${date.year}-${_two(date.month)}-${_two(date.day)}.txt';
+  }
+
+  static String _two(int n) => n.toString().padLeft(2, '0');
+
+  // Auto clear old logs (More than 30 days).
+  static Future<void> _cleanOldLogsAsync() async {
+    final now = DateTime.now();
+
+    await for (final entity in _logDir.list()) {
+      if (entity is! File) continue;
+
+      final name = entity.uri.pathSegments.last;
+      final date = _parseDateFromFileName(name);
+      if (date == null) continue;
+
+      final diff = now.difference(date).inDays;
+      if (diff > _maxKeepDays) {
+        try {
+          await entity.delete();
+        } catch (_) {}
+      }
+    }
+  }
+
+  // Parse log file from name : log_2026-01-30.txt
+  static DateTime? _parseDateFromFileName(String name) {
+    final match = RegExp(r'log_(\d{4})-(\d{2})-(\d{2})\.txt').firstMatch(name);
+
+    if (match == null) return null;
+
+    return DateTime(
+      int.parse(match.group(1)!),
+      int.parse(match.group(2)!),
+      int.parse(match.group(3)!),
+    );
+  }
+}
+
+class _AlwaysLogFilter extends LogFilter {
+  @override
+  bool shouldLog(LogEvent event) => true;
+}
+
+class FileOutput extends LogOutput {
+  final File file;
+
+  /// 串行写入队列：保证日志行按顺序落盘。原先每次 `output` 都发起一个未 await
+  /// 的 `writeAsString(append, flush: true)`，并发 append 会互相覆盖导致丢行 /
+  /// 交错，且每行一次 `FlushFileBuffers` 在 Windows 上开销很大。
+  Future<void> _pending = Future.value();
+  final List<String> _buffer = <String>[];
+  bool _drainScheduled = false;
+
+  FileOutput(this.file);
+
+  @override
+  void output(OutputEvent event) {
+    _buffer.add('${event.lines.join('\n')}\n');
+    if (_drainScheduled) return;
+    _drainScheduled = true;
+    // 合并同一事件循环内的多条日志，减少 open / write / close 次数。
+    scheduleMicrotask(_drain);
+  }
+
+  void _drain() {
+    _drainScheduled = false;
+    if (_buffer.isEmpty) return;
+    final text = _buffer.join();
+    _buffer.clear();
+    _pending = _pending.then((_) => _append(text));
+  }
+
+  Future<void> _append(String text) async {
+    try {
+      await file.writeAsString(text, mode: FileMode.append);
+    } catch (_) {
+      // 日志写入失败不应影响业务流程；下一次写入会继续尝试。
+    }
+  }
+
+  /// 等待队列中的日志全部落盘（分享 / 导出日志前调用）。
+  Future<void> flushPending() async {
+    if (_buffer.isNotEmpty) _drain();
+    await _pending;
+  }
+}
+
+class FileLogPrinter extends LogPrinter {
+  @override
+  List<String> log(LogEvent event) {
+    final time = DateTime.now().toIso8601String();
+    final level = event.level.name.toUpperCase();
+    final msg = event.message;
+
+    final buffer = StringBuffer()..write('[$time] [$level] $msg');
+
+    if (event.error != null) {
+      buffer.write('\nERROR: ${event.error}');
+    }
+    if (event.stackTrace != null) {
+      buffer.write('\nSTACK:\n${event.stackTrace}');
+    }
+
+    return [buffer.toString()];
+  }
+}

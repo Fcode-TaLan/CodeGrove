@@ -1,0 +1,70 @@
+# Dart and Flutter tooling
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+build/
+coverage/
+
+# Local development tooling
+.codegraph/
+.codex/
+.claude/
+.idea/
+.vscode/
+.fleet/
+*.iml
+
+# Operating system and editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# WorkBuddy 会话临时文件（API 快照 / 探针脚本），记忆目录 memory/ 不受影响
+.workbuddy/tmp/
+
+# Local runtime data and secrets
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Platform-generated files
+android/local.properties
+android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+ios/Flutter/.last_build_id
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.h
+ios/Runner/GeneratedPluginRegistrant.m
+linux/flutter/ephemeral/
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/ephemeral/
+windows/flutter/ephemeral/
+windows/flutter/generated_plugin_registrant.cc
+windows/flutter/generated_plugin_registrant.h
+windows/flutter/generated_plugins.cmake
+
+# Generated Dart sources
+lib/data/db/**/*.g.dart
+lib/l10n/app_localizations*.dart
+
+# Build and release artifacts
+symbols/
+*.zip
+*.apk
+*.aab
+*.ipa
+*.msix
+.workbuddy/

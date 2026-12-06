@@ -1,0 +1,2435 @@
+{
+  "@@locale": "en",
+  "mainHomePage": "Home",
+  "@mainHomePage": {
+    "description": "Navigation tile title of home page"
+  },
+  "mainTagsPage": "Tags",
+  "@mainTagsPage": {
+    "description": "Navigation tile title of tags page"
+  },
+  "mainNotiPage": "Notification",
+  "@mainNotiPage": {
+    "description": "Navigation tile title of notification page"
+  },
+  "mainUserPage": "Me",
+  "@mainUserPage": {
+    "description": "Navigation tile title of user page"
+  },
+  "loginTitle": "Account Login",
+  "@loginTitle": {},
+  "loginAccountLabel": "Email or Username",
+  "@loginAccountLabel": {},
+  "loginPasswordLabel": "Password",
+  "@loginPasswordLabel": {},
+  "loginRememberMe": "Remember me (auto re-login when expired)",
+  "@loginRememberMe": {},
+  "loginButton": "Login",
+  "@loginButton": {},
+  "loginRegister": "Create Account",
+  "@loginRegister": {},
+  "userAppBarSub": "View profile details, replies, discussions, badges, and activity",
+  "@userAppBarSub": {},
+  "userCenterSub": "Manage your profile, discussions, badges, and assets",
+  "@userCenterSub": {},
+  "notificationTitle": "Notifications",
+  "@notificationTitle": {},
+  "notificationSubtitle": "Replies, likes, follows, and system notices",
+  "@notificationSubtitle": {},
+  "notificationTabLikes": "Likes",
+  "@notificationTabLikes": {},
+  "notificationTabReplies": "Replies",
+  "@notificationTabReplies": {},
+  "notificationTabNotices": "Notices",
+  "@notificationTabNotices": {},
+  "notificationEmptyTitle": "No notifications",
+  "@notificationEmptyTitle": {},
+  "notificationEmptyTips": "Replies, mentions and system messages will appear here",
+  "@notificationEmptyTips": {},
+  "notificationNotLoginTips": "Log in to view your notifications",
+  "@notificationNotLoginTips": {},
+  "commonNotLoggedInTitle": "You are not logged in",
+  "@commonNotLoggedInTitle": {},
+  "commonEmptyPostsTitle": "No posts yet",
+  "@commonEmptyPostsTitle": {},
+  "commonPullToRefreshTips": "Pull down to refresh",
+  "@commonPullToRefreshTips": {},
+  "commonRefresh": "Refresh",
+  "@commonRefresh": {},
+  "postCreateTagRequiredInline": "A primary tag must be selected!",
+  "@postCreateTagRequiredInline": {},
+  "postCreateTitleHint": "Title",
+  "@postCreateTitleHint": {},
+  "postCreateContentHint": "Content...",
+  "@postCreateContentHint": {},
+  "postCreateSubmit": "Publish",
+  "@postCreateSubmit": {},
+  "editorPageTitle": "New Discussion",
+  "@editorPageTitle": {},
+  "editorSelectTagAction": "Select tags",
+  "@editorSelectTagAction": {},
+  "editorTagPrimaryPlaceholder": "Please select a primary tag",
+  "@editorTagPrimaryPlaceholder": {},
+  "editorPrimaryTagSection": "Primary tag",
+  "@editorPrimaryTagSection": {},
+  "editorSecondaryTagSection": "Secondary tags",
+  "@editorSecondaryTagSection": {},
+  "editorAddPollAction": "Add poll",
+  "@editorAddPollAction": {},
+  "editorPollAddedAction": "Poll added",
+  "@editorPollAddedAction": {},
+  "editorToolbarHeading": "Heading",
+  "@editorToolbarHeading": {},
+  "editorToolbarBold": "Bold",
+  "@editorToolbarBold": {},
+  "editorToolbarItalic": "Italic",
+  "@editorToolbarItalic": {},
+  "editorToolbarStrike": "Strikethrough",
+  "@editorToolbarStrike": {},
+  "editorToolbarQuote": "Quote",
+  "@editorToolbarQuote": {},
+  "editorToolbarCode": "Code",
+  "@editorToolbarCode": {},
+  "editorToolbarLink": "Link",
+  "@editorToolbarLink": {},
+  "editorToolbarImage": "Image",
+  "@editorToolbarImage": {},
+  "editorToolbarBulletList": "Bullet list",
+  "@editorToolbarBulletList": {},
+  "editorToolbarNumberList": "Numbered list",
+  "@editorToolbarNumberList": {},
+  "editorToolbarMention": "Mention",
+  "@editorToolbarMention": {},
+  "editorToolbarEmoji": "Emoji",
+  "@editorToolbarEmoji": {},
+  "editorToolbarMore": "More",
+  "@editorToolbarMore": {},
+  "editorToolbarMyFiles": "Upload file",
+  "@editorToolbarMyFiles": {},
+  "editorPreviewEmpty": "Nothing to preview yet — start typing",
+  "@editorPreviewEmpty": {},
+  "editorPaneMarkdown": "Markdown",
+  "@editorPaneMarkdown": {},
+  "editorPanePreview": "Preview",
+  "@editorPanePreview": {},
+  "editorSplitHandleHint": "Drag to resize, double-tap to reset",
+  "@editorSplitHandleHint": {},
+  "tagDialogTitle": "Select Tags",
+  "@tagDialogTitle": {},
+  "tagDialogCustomTag": "Custom Tag",
+  "@tagDialogCustomTag": {},
+  "tagDialogClose": "Close",
+  "@tagDialogClose": {},
+  "commonNoticeTitleContentEmpty": "Title and content cannot be empty",
+  "@commonNoticeTitleContentEmpty": {},
+  "commonNoticeTitleTooShort": "Title must be at least 6 characters",
+  "@commonNoticeTitleTooShort": {},
+  "commonNoticePrimaryTagRequired": "A primary tag must be selected!",
+  "@commonNoticePrimaryTagRequired": {},
+  "commonNoticeCustomTagTodo": "Custom tag feature is not implemented yet",
+  "@commonNoticeCustomTagTodo": {},
+  "authLoginRequired": "Please log in first!",
+  "@authLoginRequired": {},
+  "authLoginExpired": "Session expired!",
+  "@authLoginExpired": {},
+  "postCreateFailedTitle": "Publish Failed",
+  "@postCreateFailedTitle": {},
+  "postCreateFailedNetwork": "Possible network issue",
+  "@postCreateFailedNetwork": {},
+  "postCreateDataError": "Data error",
+  "@postCreateDataError": {},
+  "postCreateSuccess": "Published successfully",
+  "@postCreateSuccess": {},
+  "postActionFollow": "Follow",
+  "@postActionFollow": {},
+  "postActionUnfollow": "Unfollow",
+  "@postActionUnfollow": {},
+  "splashTitle": "Syncing Data",
+  "@splashTitle": {},
+  "splashDescription": "The client is synchronizing data from the forum server. Please wait...",
+  "@splashDescription": {},
+  "splashStateInitNetwork": "Initializing network...",
+  "@splashStateInitNetwork": {},
+  "splashStateSyncUser": "Syncing user data...",
+  "@splashStateSyncUser": {},
+  "splashStateSyncTags": "Syncing tags...",
+  "@splashStateSyncTags": {},
+  "splashStateFinished": "Synchronization complete",
+  "@splashStateFinished": {},
+  "splashErrorTitle": "Synchronization failed",
+  "@splashErrorTitle": {},
+  "splashErrorTips": "Unable to complete startup sync due to network or site issues.",
+  "@splashErrorTips": {},
+  "splashErrorSiteNotConfigured": "Site is not configured. Please set up a forum address first.",
+  "@splashErrorSiteNotConfigured": {},
+  "splashActionRetry": "Retry",
+  "@splashActionRetry": {},
+  "splashActionGoSetup": "Configure Site",
+  "@splashActionGoSetup": {},
+  "commonNoticeInitViewError": "Initialization view error",
+  "@commonNoticeInitViewError": {},
+  "userAppBarTitle": "User Profile",
+  "@userAppBarTitle": {},
+  "userInvalidAccountTitle": "Invalid Account",
+  "@userInvalidAccountTitle": {},
+  "userInvalidAccountTips": "Sorry, we cannot find this account",
+  "@userInvalidAccountTips": {},
+  "userNotLoginTitle": "Not Logged In",
+  "@userNotLoginTitle": {},
+  "userNotLoginTips": "Please log in to view this page",
+  "@userNotLoginTips": {},
+  "userDiscussionHintPrefix": "in ",
+  "@userDiscussionHintPrefix": {},
+  "userRegisterAtPrefix": "Joined",
+  "@userRegisterAtPrefix": {},
+  "userLoading": "Loading...",
+  "@userLoading": {},
+  "userOnline": "Online",
+  "@userOnline": {},
+  "userBioPrefix": "Bio",
+  "@userBioPrefix": {},
+  "userBioEmpty": "This user has not added a bio yet.",
+  "@userBioEmpty": {},
+  "userIdentityMe": "My Profile",
+  "@userIdentityMe": {},
+  "userIdentityOther": "Profile",
+  "@userIdentityOther": {},
+  "userDetailsExpand": "Show more",
+  "@userDetailsExpand": {},
+  "userDetailsCollapse": "Show less",
+  "@userDetailsCollapse": {},
+  "userDetailsTitle": "Details",
+  "@userDetailsTitle": {},
+  "userSectionInfo": "Info",
+  "@userSectionInfo": {},
+  "userSectionFollowing": "Following",
+  "@userSectionFollowing": {},
+  "userSectionTrade": "Trade",
+  "@userSectionTrade": {},
+  "userTradeEmptyTitle": "No trades with this user",
+  "@userTradeEmptyTitle": {},
+  "userTradeEmptyTips": "Start a trade to exchange points and decorations with this user.",
+  "@userTradeEmptyTips": {},
+  "userFollowingEmptyTitle": "No followed discussions yet",
+  "@userFollowingEmptyTitle": {},
+  "userFollowingEmptyTips": "Tap \"Follow\" on a discussion page and it will show up here.",
+  "@userFollowingEmptyTips": {},
+  "userFollowingUnfollowTitle": "Unfollow",
+  "@userFollowingUnfollowTitle": {},
+  "userFollowingUnfollowConfirm": "Unfollow \"{title}\"? You will stop receiving updates from this discussion.",
+  "@userFollowingUnfollowConfirm": {},
+  "userFollowingUnfollowAction": "Unfollow",
+  "@userFollowingUnfollowAction": {},
+  "userFollowingUnfollowSuccess": "Unfollowed",
+  "@userFollowingUnfollowSuccess": {},
+  "userFollowingUnfollowFailed": "Failed to unfollow, please try again later",
+  "@userFollowingUnfollowFailed": {},
+  "userSectionAssets": "Assets",
+  "@userSectionAssets": {},
+  "userDiscussionCountLabel": "Discussions",
+  "@userDiscussionCountLabel": {},
+  "userCommentCountLabel": "Replies",
+  "@userCommentCountLabel": {},
+  "userEmptyTopicsTitle": "No discussions yet",
+  "@userEmptyTopicsTitle": {},
+  "userEmptyTopicsTips": "This user has not started any discussions yet.",
+  "@userEmptyTopicsTips": {},
+  "userBadgesEmptyTitle": "No badges yet",
+  "@userBadgesEmptyTitle": {},
+  "userBadgesEmptyTips": "This user has no visible badges or group marks yet.",
+  "@userBadgesEmptyTips": {},
+  "userFieldHidden": "Hidden",
+  "@userFieldHidden": {},
+  "userFieldId": "User ID",
+  "@userFieldId": {},
+  "userFieldUsername": "Username",
+  "@userFieldUsername": {},
+  "userFieldEmail": "Email",
+  "@userFieldEmail": {},
+  "userFieldLastSeen": "Last seen",
+  "@userFieldLastSeen": {},
+  "userFieldJoinedAt": "Joined",
+  "@userFieldJoinedAt": {},
+  "userExpLabel": "Progress",
+  "@userExpLabel": {},
+  "commonNoticeFetchPostFailed": "Failed to fetch post information",
+  "@commonNoticeFetchPostFailed": {},
+  "accountAppBarTitle": "Account",
+  "@accountAppBarTitle": {},
+  "authNotLoginTips": "Please log in to view your profile information",
+  "@authNotLoginTips": {},
+  "commonActionLogout": "Log Out",
+  "@commonActionLogout": {},
+  "commonActionSettings": "Settings",
+  "@commonActionSettings": {},
+  "commonNoticeWorkInProgress": "This feature is under development",
+  "@commonNoticeWorkInProgress": {},
+  "authLogin": "Log In",
+  "@authLogin": {},
+  "authLogout": "Log Out",
+  "@authLogout": {},
+  "userCenter": "Profile",
+  "@userCenter": {},
+  "commonNoticeOpenFailed": "Failed to open",
+  "@commonNoticeOpenFailed": {},
+  "refreshPullToRefresh": "Pull down to refresh",
+  "@refreshPullToRefresh": {},
+  "refreshReleaseToRefresh": "Release to refresh",
+  "@refreshReleaseToRefresh": {},
+  "refreshRefreshing": "Refreshing...",
+  "@refreshRefreshing": {},
+  "refreshRefreshSuccess": "Refresh successful",
+  "@refreshRefreshSuccess": {},
+  "refreshRefreshFailed": "Refresh failed",
+  "@refreshRefreshFailed": {},
+  "refreshPullToLoad": "Pull up to load more",
+  "@refreshPullToLoad": {},
+  "refreshReleaseToLoad": "Release to load more",
+  "@refreshReleaseToLoad": {},
+  "refreshLoading": "Loading...",
+  "@refreshLoading": {},
+  "refreshLoadSuccess": "Load successful",
+  "@refreshLoadSuccess": {},
+  "refreshLoadFailed": "Load failed",
+  "@refreshLoadFailed": {},
+  "refreshNoMore": "No more content",
+  "@refreshNoMore": {},
+  "aboutTitle": "About",
+  "@aboutTitle": {},
+  "aboutVersion": "Version",
+  "@aboutVersion": {},
+  "aboutCheckUpdate": "Check for Updates",
+  "@aboutCheckUpdate": {},
+  "aboutAlreadyLatest": "You're already on the latest version",
+  "@aboutAlreadyLatest": {},
+  "aboutUpdateCheckFailed": "Failed to check for updates",
+  "@aboutUpdateCheckFailed": {},
+  "aboutDownloadUpdate": "Download",
+  "@aboutDownloadUpdate": {},
+  "aboutUpdateNoDescription": "No release notes were provided for this version",
+  "@aboutUpdateNoDescription": {},
+  "aboutUpdateVersionLabel": "Latest version: {version}",
+  "@aboutUpdateVersionLabel": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "aboutAuthor": "Author",
+  "@aboutAuthor": {},
+  "aboutProjectLink": "Project Link",
+  "@aboutProjectLink": {},
+  "aboutLicense": "License",
+  "@aboutLicense": {},
+  "aboutAppLog": "App Logs",
+  "@aboutAppLog": {},
+  "commonNoticeCopiedToClipboard": "Copied {content} to clipboard",
+  "@commonNoticeCopiedToClipboard": {
+    "placeholders": {
+      "content": {}
+    }
+  },
+  "settingsPersonalizeTitle": "Appearance",
+  "@settingsPersonalizeTitle": {},
+  "settingsThemeSection": "Theme",
+  "@settingsThemeSection": {},
+  "settingsThemeMode": "Theme Mode",
+  "@settingsThemeMode": {},
+  "settingsThemeColor": "Theme Color",
+  "@settingsThemeColor": {},
+  "settingsFontSection": "Font",
+  "@settingsFontSection": {},
+  "settingsFontSize": "Font Size",
+  "@settingsFontSize": {},
+  "commonActionCancel": "Cancel",
+  "@commonActionCancel": {},
+  "settingsCommonTitle": "General",
+  "@settingsCommonTitle": {},
+  "settingsAutoCheckUpdate": "Auto Check for Updates",
+  "@settingsAutoCheckUpdate": {},
+  "settingsAutoCheckUpdateDesc": "Check for updates when the app starts",
+  "@settingsAutoCheckUpdateDesc": {},
+  "settingsCheckUpdateDesc": "Check GitHub Releases for a newer CodeGrove version",
+  "@settingsCheckUpdateDesc": {},
+  "settingsLanguage": "Language",
+  "@settingsLanguage": {},
+  "settingsLanguageSelect": "Select Language",
+  "@settingsLanguageSelect": {},
+  "settingsDataSection": "Data",
+  "@settingsDataSection": {},
+  "settingsCacheManagement": "Cache Management",
+  "@settingsCacheManagement": {},
+  "cacheManagementSafeSubtitle": "Only app-created caches are managed; system AppData is not scanned",
+  "@cacheManagementSafeSubtitle": {},
+  "cacheStorageOverviewTitle": "Storage Overview",
+  "@cacheStorageOverviewTitle": {},
+  "cacheRecordsCount": "{count} records",
+  "@cacheRecordsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "cacheImagesSize": "Image cache {size}",
+  "@cacheImagesSize": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "cacheLocalDataSectionTitle": "Local Data Cache",
+  "@cacheLocalDataSectionTitle": {},
+  "cacheImageFileSectionTitle": "Image File Cache",
+  "@cacheImageFileSectionTitle": {},
+  "cacheClearAllSectionTitle": "Clear All",
+  "@cacheClearAllSectionTitle": {},
+  "cacheClearAllTitle": "Clear all cache",
+  "@cacheClearAllTitle": {},
+  "cacheClearAllSubtitle": "Clear local data cache and image file cache",
+  "@cacheClearAllSubtitle": {},
+  "cacheAvatarImageTitle": "Avatar image cache",
+  "@cacheAvatarImageTitle": {},
+  "cacheAvatarImageDesc": "User avatars and profile avatar images",
+  "@cacheAvatarImageDesc": {},
+  "cacheContentImageTitle": "Content image cache",
+  "@cacheContentImageTitle": {},
+  "cacheContentImageDesc": "Post body and content page images",
+  "@cacheContentImageDesc": {},
+  "cacheAssetThumbTitle": "Attachment thumbnail cache",
+  "@cacheAssetThumbTitle": {},
+  "cacheAssetThumbDesc": "Asset and attachment page thumbnails",
+  "@cacheAssetThumbDesc": {},
+  "cacheDiscussionsTitle": "Discussion metadata",
+  "@cacheDiscussionsTitle": {},
+  "cacheDiscussionsDesc": "Discussion metadata for home, following, and user discussions",
+  "@cacheDiscussionsDesc": {},
+  "cachePostsTitle": "Post content",
+  "@cachePostsTitle": {},
+  "cachePostsDesc": "First posts, replies, and user reply content",
+  "@cachePostsDesc": {},
+  "cacheUsersTitle": "User profiles",
+  "@cacheUsersTitle": {},
+  "cacheUsersDesc": "User profiles and user directory cache",
+  "@cacheUsersDesc": {},
+  "cacheTagsTitle": "Tag directory",
+  "@cacheTagsTitle": {},
+  "cacheTagsDesc": "Forum tags and tag hierarchy cache",
+  "@cacheTagsDesc": {},
+  "cacheNotificationsTitle": "Notification records",
+  "@cacheNotificationsTitle": {},
+  "cacheNotificationsDesc": "Notification list and read-state cache",
+  "@cacheNotificationsDesc": {},
+  "cacheCollectionsTitle": "List indexes",
+  "@cacheCollectionsTitle": {},
+  "cacheCollectionsDesc": "Sorted list windows for home, following, and directories",
+  "@cacheCollectionsDesc": {},
+  "settingsDataManagement": "Data Management",
+  "@settingsDataManagement": {},
+  "settingsReconfigureSite": "Reconfigure Site",
+  "@settingsReconfigureSite": {},
+  "dialogConfirmTitle": "Confirm",
+  "@dialogConfirmTitle": {},
+  "dialogDeleteCacheConfirm": "Delete this cache?",
+  "@dialogDeleteCacheConfirm": {},
+  "dialogClearCacheConfirm": "Clear all cache?",
+  "@dialogClearCacheConfirm": {},
+  "commonActionRefresh": "Refresh",
+  "@commonActionRefresh": {},
+  "dialogNo": "No",
+  "@dialogNo": {},
+  "dialogYes": "Yes",
+  "@dialogYes": {},
+  "commonNoticeDeleteFailed": "Delete failed...",
+  "@commonNoticeDeleteFailed": {},
+  "authLoginTitle": "Login",
+  "@authLoginTitle": {},
+  "authEmptyCredential": "Account or password cannot be empty",
+  "@authEmptyCredential": {},
+  "authLoginFailed": "Network error or incorrect account/password",
+  "@authLoginFailed": {},
+  "authUserInfoError": "Failed to retrieve user information",
+  "@authUserInfoError": {},
+  "authLoginSuccess": "Success! User: {username}",
+  "@authLoginSuccess": {
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "notificationLevelUpdatedTitle": "Level achieved: {levelName}",
+  "notificationLevelUpdatedDesc": "Level above {minExp}",
+  "notificationPostMentionedTitle": "Replied to you",
+  "@notificationPostMentionedTitle": {},
+  "notificationPostMentionedDesc": "Post: {content}",
+  "notificationPostLikedTitle": "Liked your post",
+  "@notificationPostLikedTitle": {},
+  "notificationPostLikedDesc": "Post: {content}",
+  "notificationNewPostByUserTitle": "{username} posted a new reply",
+  "@notificationNewPostByUserTitle": {
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "notificationNewPostByUserDesc": "Discussion: {title}",
+  "@notificationNewPostByUserDesc": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "notificationNewDiscussionByUserTitle": "{username} started a new discussion",
+  "@notificationNewDiscussionByUserTitle": {
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "notificationNewDiscussionByUserDesc": "Discussion: {title}",
+  "@notificationNewDiscussionByUserDesc": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "notificationNewFollowerTitle": "{username} followed you",
+  "@notificationNewFollowerTitle": {
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "notificationNewFollowerDesc": "Tap to view profile",
+  "@notificationNewFollowerDesc": {},
+  "notificationQuestDoneTitle": "Quest completed",
+  "@notificationQuestDoneTitle": {},
+  "notificationQuestDoneDesc": "You completed a quest",
+  "@notificationQuestDoneDesc": {},
+  "notificationDiscussionFallback": "Related discussion",
+  "@notificationDiscussionFallback": {},
+  "notificationBadgeReceivedTitle": "Badge received",
+  "@notificationBadgeReceivedTitle": {},
+  "notificationBadgeReceivedDesc": "Badge details are not supported yet",
+  "@notificationBadgeReceivedDesc": {},
+  "notificationWarningTitle": "Warning from {username}",
+  "notificationWarningDesc": "{strikes} strike(s): {comment}",
+  "notificationUnsupportedTitle": "Unsupported notification",
+  "@notificationUnsupportedTitle": {},
+  "notificationUnsupportedDesc": "Please check it on the web version",
+  "@notificationUnsupportedDesc": {},
+  "@notificationLevelUpdatedTitle": {
+    "placeholders": {
+      "levelName": {}
+    }
+  },
+  "@notificationLevelUpdatedDesc": {
+    "placeholders": {
+      "minExp": {}
+    }
+  },
+  "@notificationPostMentionedDesc": {
+    "placeholders": {
+      "content": {}
+    }
+  },
+  "@notificationPostLikedDesc": {
+    "placeholders": {
+      "content": {}
+    }
+  },
+  "@notificationWarningTitle": {
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "@notificationWarningDesc": {
+    "placeholders": {
+      "strikes": {},
+      "comment": {}
+    }
+  },
+  "authUserNotLogin": "User not logged in",
+  "@authUserNotLogin": {},
+  "notificationMarkReadSuccess": "Marked as read",
+  "@notificationMarkReadSuccess": {},
+  "notificationMarkReadFailed": "Failed to mark as read",
+  "@notificationMarkReadFailed": {},
+  "notificationMarkAllReadFailed": "Failed to mark all as read",
+  "@notificationMarkAllReadFailed": {},
+  "notificationMarkAllReadNoNeed": "Already all read.",
+  "@notificationMarkAllReadNoNeed": {},
+  "notificationClearAllFailed": "Failed to clear all notifications",
+  "@notificationClearAllFailed": {},
+  "notificationClearAllSuccess": "All notifications cleared",
+  "@notificationClearAllSuccess": {},
+  "notificationFetchDiscussionFailed": "Failed to fetch discussion details",
+  "@notificationFetchDiscussionFailed": {},
+  "commonLike": "Like",
+  "@commonLike": {},
+  "replyInputHint": "Write your reply…",
+  "@replyInputHint": {},
+  "replyOpenEditor": "Open editor",
+  "@replyOpenEditor": {},
+  "editorReplyToTitle": "Reply to: {target}",
+  "@editorReplyToTitle": {
+    "placeholders": {
+      "target": {}
+    }
+  },
+  "imageSaveTooltip": "Save Image",
+  "@imageSaveTooltip": {},
+  "imageSaveSuccess": "Image saved to {savedPath}",
+  "@imageSaveSuccess": {
+    "placeholders": {
+      "savedPath": {}
+    }
+  },
+  "imageSaveFailed": "Save failed: {error}",
+  "@imageSaveFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "postCardReplyCount": "{count} replies",
+  "@postCardReplyCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "postCardViewCount": "{count} views",
+  "@postCardViewCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commonActionConfirm": "Confirm",
+  "@commonActionConfirm": {},
+  "commonActionDisagree": "Disagree",
+  "@commonActionDisagree": {},
+  "commonActionAgree": "Agree",
+  "@commonActionAgree": {},
+  "commonActionAgreeAndContinue": "Agree and Continue",
+  "@commonActionAgreeAndContinue": {},
+  "commonActionFinishAndEnter": "Finish and Enter",
+  "@commonActionFinishAndEnter": {},
+  "dialogInputNumberHint": "Please enter a number",
+  "@dialogInputNumberHint": {},
+  "dialogInputTextHint": "Please enter text",
+  "@dialogInputTextHint": {},
+  "authLogoutSuccess": "Logged out successfully!",
+  "@authLogoutSuccess": {},
+  "authLogoutDialogTitle": "Log Out",
+  "@authLogoutDialogTitle": {},
+  "authLogoutDialogContent": "Do you want to log out?",
+  "@authLogoutDialogContent": {},
+  "noticeWorkInProgressTips": "This feature is still under development",
+  "@noticeWorkInProgressTips": {},
+  "searchStartHint": "Start searching 👀",
+  "@searchStartHint": {},
+  "searchHistoryTitle": "Search History",
+  "@searchHistoryTitle": {},
+  "searchHistoryClearAction": "Clear",
+  "@searchHistoryClearAction": {},
+  "searchHistoryClearConfirm": "Clear all search history?",
+  "@searchHistoryClearConfirm": {},
+  "searchHistoryDeleteAction": "Delete",
+  "@searchHistoryDeleteAction": {},
+  "searchResultEmptyTitle": "No related content found",
+  "@searchResultEmptyTitle": {},
+  "searchResultEmptyTips": "Try another keyword",
+  "@searchResultEmptyTips": {},
+  "networkNotConnectedTitle": "Network Disconnected",
+  "@networkNotConnectedTitle": {},
+  "networkNotConnectedMsg": "Please check your network connection",
+  "@networkNotConnectedMsg": {},
+  "homeUserServiceInitFailed": "Failed to initialize user service",
+  "@homeUserServiceInitFailed": {},
+  "homeUserLoginExpiredNeedRelogin": "Login has expired. Please log in again",
+  "@homeUserLoginExpiredNeedRelogin": {},
+  "homeForumInfoFetchFailed": "Failed to fetch forum information...",
+  "@homeForumInfoFetchFailed": {},
+  "themeSelectTagHint": "Please select a tag.",
+  "@themeSelectTagHint": {},
+  "postSortByHot": "By Hot",
+  "@postSortByHot": {},
+  "postSortByTime": "By Time",
+  "@postSortByTime": {},
+  "postSortOldest": "Oldest first",
+  "@postSortOldest": {},
+  "postSortNewest": "Newest first",
+  "@postSortNewest": {},
+  "postContentLoadingHtml": "<p>Loading...</p>",
+  "@postContentLoadingHtml": {},
+  "postContentUnavailableHtml": "<p>Content unavailable... possible network issue</p>",
+  "@postContentUnavailableHtml": {},
+  "postContentUnavailable": "Unable to load post content",
+  "@postContentUnavailable": {},
+  "postActionComment": "Comment",
+  "@postActionComment": {},
+  "postReplyPrefix": "Replies: {count}",
+  "@postReplyPrefix": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "postTitlePrefix": "Post: {title}",
+  "@postTitlePrefix": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "postNoReplyTitle": "No replies yet",
+  "@postNoReplyTitle": {},
+  "postNoReplyTips": "Be the first to comment",
+  "@postNoReplyTips": {},
+  "replyToUserHint": "Reply @{username}",
+  "@replyToUserHint": {
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "postLikeFailedTitle": "Like Failed",
+  "@postLikeFailedTitle": {},
+  "postLikeFailedNetwork": "Possible network error",
+  "@postLikeFailedNetwork": {},
+  "postUnlikeSuccess": "Unliked successfully!",
+  "@postUnlikeSuccess": {},
+  "postLikeSuccess": "Liked successfully!",
+  "@postLikeSuccess": {},
+  "setupInitDone": "Initialization complete!",
+  "@setupInitDone": {},
+  "setupSiteUrlEmpty": "Site URL cannot be empty!",
+  "@setupSiteUrlEmpty": {},
+  "setupSiteUrlInvalid": "Please enter a valid site URL",
+  "@setupSiteUrlInvalid": {},
+  "setupNetworkError": "Network error",
+  "@setupNetworkError": {},
+  "setupFetchSiteInfoFailed": "Failed to fetch site info",
+  "@setupFetchSiteInfoFailed": {},
+  "setupSiteConfigTitle": "Configure Site",
+  "@setupSiteConfigTitle": {},
+  "setupSiteConfigDesc": "Please enter your Flarum site URL:",
+  "@setupSiteConfigDesc": {},
+  "setupSiteAddressLabel": "Site URL",
+  "@setupSiteAddressLabel": {},
+  "setupLicenseTitle": "GNU GPL v2 License",
+  "@setupLicenseTitle": {},
+  "setupGreetingTitle": "Welcome!",
+  "@setupGreetingTitle": {},
+  "setupGreetingSubtitle": "Welcome to CodeGroveApp",
+  "@setupGreetingSubtitle": {},
+  "setupFeatureDiscuss": "Join discussions and discover valuable ideas",
+  "@setupFeatureDiscuss": {},
+  "setupFeatureNoti": "Get replies and notifications",
+  "@setupFeatureNoti": {},
+  "setupFeatureBookmark": "Bookmark content you care about",
+  "@setupFeatureBookmark": {},
+  "setupLicenseReadAgreeTips": "Before continuing, please read and agree to the license",
+  "@setupLicenseReadAgreeTips": {},
+  "setupViewLicense": "View License",
+  "@setupViewLicense": {},
+  "setupLagGood": "Good connection",
+  "@setupLagGood": {},
+  "setupLagFair": "Average connection",
+  "@setupLagFair": {},
+  "setupLagSlow": "Slow connection",
+  "@setupLagSlow": {},
+  "setupReadyTitle": "{siteTitle} is almost ready!",
+  "@setupReadyTitle": {
+    "placeholders": {
+      "siteTitle": {}
+    }
+  },
+  "setupReadySubtitle": "Site is ready",
+  "@setupReadySubtitle": {},
+  "setupSiteConnectionStatus": "Site connection status",
+  "@setupSiteConnectionStatus": {},
+  "devMenuTitle": "Developer Menu",
+  "@devMenuTitle": {},
+  "languageEnglish": "English",
+  "@languageEnglish": {},
+  "languageSimplifiedChinese": "Simplified Chinese",
+  "@languageSimplifiedChinese": {},
+  "languageTraditionalChinese": "Traditional Chinese",
+  "@languageTraditionalChinese": {},
+  "languageJapanese": "Japanese",
+  "@languageJapanese": {},
+  "languageKorean": "Korean",
+  "@languageKorean": {},
+  "languageVietnamese": "Vietnamese",
+  "@languageVietnamese": {},
+  "themeModeSystem": "System",
+  "@themeModeSystem": {},
+  "themeModeLight": "Light",
+  "@themeModeLight": {},
+  "themeModeDark": "Dark",
+  "@themeModeDark": {},
+  "themeColorDynamic": "Dynamic",
+  "@themeColorDynamic": {},
+  "themeColorBlue": "Blue",
+  "@themeColorBlue": {},
+  "themeColorLightBlue": "Light Blue",
+  "@themeColorLightBlue": {},
+  "themeColorCyan": "Cyan",
+  "@themeColorCyan": {},
+  "themeColorTeal": "Teal",
+  "@themeColorTeal": {},
+  "themeColorGreen": "Green",
+  "@themeColorGreen": {},
+  "themeColorLime": "Lime",
+  "@themeColorLime": {},
+  "themeColorYellow": "Yellow",
+  "@themeColorYellow": {},
+  "themeColorAmber": "Amber",
+  "@themeColorAmber": {},
+  "themeColorOrange": "Orange",
+  "@themeColorOrange": {},
+  "themeColorDeepOrange": "Deep Orange",
+  "@themeColorDeepOrange": {},
+  "themeColorRed": "Red",
+  "@themeColorRed": {},
+  "themeColorPink": "Pink",
+  "@themeColorPink": {},
+  "themeColorPurple": "Purple",
+  "@themeColorPurple": {},
+  "themeColorDeepPurple": "Deep Purple",
+  "@themeColorDeepPurple": {},
+  "themeColorIndigo": "Indigo",
+  "@themeColorIndigo": {},
+  "themeColorBrown": "Brown",
+  "@themeColorBrown": {},
+  "themeColorBlueGrey": "Blue Grey",
+  "@themeColorBlueGrey": {},
+  "themeColorGrey": "Grey",
+  "@themeColorGrey": {},
+  "commonCountTenThousandSuffix": "w",
+  "@commonCountTenThousandSuffix": {},
+  "timeJustNow": "just now",
+  "@timeJustNow": {},
+  "timeMinutesAgo": "{minutes}m ago",
+  "@timeMinutesAgo": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "timeHoursAgo": "{hours}h ago",
+  "@timeHoursAgo": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "mainDetailPlaceholderTitle": "Select a post",
+  "@mainDetailPlaceholderTitle": {},
+  "mainDetailPlaceholderTips": "Choose a post from the middle list to preview details here",
+  "@mainDetailPlaceholderTips": {},
+  "mainDetailUnsupportedTitle": "No detail pane on this page",
+  "@mainDetailUnsupportedTitle": {},
+  "mainDetailUnsupportedTips": "Split detail view is currently available for Home posts only",
+  "@mainDetailUnsupportedTips": {},
+  "homeSectionAllTopics": "All discussions",
+  "@homeSectionAllTopics": {},
+  "homeSectionFollowing": "Following",
+  "@homeSectionFollowing": {},
+  "homeFollowingSort": "Sort",
+  "@homeFollowingSort": {},
+  "homeFollowingSortHottest": "Hottest",
+  "@homeFollowingSortHottest": {},
+  "homeFollowingSortLatestReply": "Latest replies",
+  "@homeFollowingSortLatestReply": {},
+  "homeFollowingSortNewest": "Newest",
+  "@homeFollowingSortNewest": {},
+  "homeFollowingSortOldest": "Oldest",
+  "@homeFollowingSortOldest": {},
+  "homeFollowingSortMostViews": "Most views",
+  "@homeFollowingSortMostViews": {},
+  "homeFollowingFilter": "Filter",
+  "@homeFollowingFilter": {},
+  "homeFollowingFilterPosts": "Posts",
+  "@homeFollowingFilterPosts": {},
+  "homeFollowingFilterTags": "Tags",
+  "@homeFollowingFilterTags": {},
+  "homeFollowingNotLoginTips": "Log in to view the posts you follow",
+  "@homeFollowingNotLoginTips": {},
+  "homeSectionUsers": "Users",
+  "@homeSectionUsers": {},
+  "homeUserDirectoryNotLoginTips": "Log in to view the user directory",
+  "@homeUserDirectoryNotLoginTips": {},
+  "homeSectionGroups": "Groups",
+  "@homeSectionGroups": {},
+  "homeSectionBadges": "Badges",
+  "@homeSectionBadges": {},
+  "badgePageEmptyTitle": "No badge categories yet",
+  "@badgePageEmptyTitle": {},
+  "badgePageEmptyTips": "Try refreshing later to see newly added community badges.",
+  "@badgePageEmptyTips": {},
+  "badgePageEarnedSuffix": "users earned this badge",
+  "@badgePageEarnedSuffix": {},
+  "homeUserDirectoryEmptyTitle": "No users found",
+  "@homeUserDirectoryEmptyTitle": {},
+  "homeUserDirectoryEmptyTips": "Try refreshing or adjusting the filters.",
+  "@homeUserDirectoryEmptyTips": {},
+  "homeUserDirectorySort": "Sort",
+  "@homeUserDirectorySort": {},
+  "homeUserDirectorySortNewest": "Newest",
+  "@homeUserDirectorySortNewest": {},
+  "homeUserDirectorySortOldest": "Oldest",
+  "@homeUserDirectorySortOldest": {},
+  "homeUserDirectorySortUsernameAsc": "Username (A-Z)",
+  "@homeUserDirectorySortUsernameAsc": {},
+  "homeUserDirectorySortUsernameDesc": "Username (Z-A)",
+  "@homeUserDirectorySortUsernameDesc": {},
+  "homeUserDirectorySortMostTopics": "Most discussions",
+  "@homeUserDirectorySortMostTopics": {},
+  "homeUserDirectorySortLeastTopics": "Least discussions",
+  "@homeUserDirectorySortLeastTopics": {},
+  "homeUserDirectorySortMostExp": "Most EXP",
+  "@homeUserDirectorySortMostExp": {},
+  "homeUserDirectorySortLeastExp": "Least EXP",
+  "@homeUserDirectorySortLeastExp": {},
+  "homeUserDirectoryFilterGroup": "Group",
+  "@homeUserDirectoryFilterGroup": {},
+  "homeUserDirectoryFilterAll": "All groups",
+  "@homeUserDirectoryFilterAll": {},
+  "homeUserDirectorySearchHint": "Search users",
+  "@homeUserDirectorySearchHint": {},
+  "homeUserDirectoryRefresh": "Refresh",
+  "@homeUserDirectoryRefresh": {},
+  "userAvatarCropTitle": "Upload",
+  "@userAvatarCropTitle": {},
+  "userAvatarCropHint": "Drag and scale the image, then upload a square avatar crop.",
+  "@userAvatarCropHint": {},
+  "userAvatarCropUpload": "Crop and upload",
+  "@userAvatarCropUpload": {},
+  "userAvatarUploadSuccess": "Avatar updated",
+  "@userAvatarUploadSuccess": {},
+  "userAvatarUploadFailed": "Failed to upload avatar",
+  "@userAvatarUploadFailed": {},
+  "userAvatarSelectFailed": "Failed to select image",
+  "@userAvatarSelectFailed": {},
+  "userAvatarInvalidImage": "Unable to read the selected image",
+  "@userAvatarInvalidImage": {},
+  "userBioEditTitle": "Edit bio",
+  "@userBioEditTitle": {},
+  "userBioEditHint": "Write something about yourself",
+  "@userBioEditHint": {},
+  "userBioUpdateSuccess": "Bio updated",
+  "@userBioUpdateSuccess": {},
+  "userBioUpdateFailed": "Failed to update bio",
+  "@userBioUpdateFailed": {},
+  "userNicknameEditTitle": "Edit nickname",
+  "@userNicknameEditTitle": {},
+  "userNicknameEditHint": "Enter a new display nickname",
+  "@userNicknameEditHint": {},
+  "userNicknameUpdateSuccess": "Nickname updated",
+  "@userNicknameUpdateSuccess": {},
+  "userNicknameUpdateFailed": "Failed to update nickname",
+  "@userNicknameUpdateFailed": {},
+  "assetsManagerTitle": "File Manager",
+  "@assetsManagerTitle": {},
+  "assetsUpload": "Upload",
+  "@assetsUpload": {},
+  "assetsUploadDenied": "This account does not have upload permission",
+  "@assetsUploadDenied": {},
+  "assetsUploadSuccess": "File uploaded",
+  "@assetsUploadSuccess": {},
+  "assetsUploadFailed": "Failed to upload file",
+  "@assetsUploadFailed": {},
+  "assetsMyFiles": "My files",
+  "@assetsMyFiles": {},
+  "assetsSharedMedia": "Shared media",
+  "@assetsSharedMedia": {},
+  "assetsEmptyTitle": "No uploaded files yet",
+  "@assetsEmptyTitle": {},
+  "assetsEmptyTips": "Images and files you upload will appear here.",
+  "@assetsEmptyTips": {},
+  "assetsCancel": "Cancel",
+  "@assetsCancel": {},
+  "assetsNoSelection": "No file selected",
+  "@assetsNoSelection": {},
+  "assetsUseSelected": "Use file",
+  "@assetsUseSelected": {},
+  "assetsHideFile": "Hide file",
+  "@assetsHideFile": {},
+  "assetsDeleteFile": "Delete file",
+  "@assetsDeleteFile": {},
+  "assetsDeleteConfirm": "Delete \"{name}\"?",
+  "@assetsDeleteConfirm": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "assetsDeleteSuccess": "File deleted",
+  "@assetsDeleteSuccess": {},
+  "assetsDeleteFailed": "Failed to delete file",
+  "@assetsDeleteFailed": {},
+  "assetsImagePreview": "Image preview",
+  "@assetsImagePreview": {},
+  "assetsFileSize": "{size}",
+  "@assetsFileSize": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "commonActionOpen": "Open",
+  "@commonActionOpen": {},
+  "commonActionClose": "Close",
+  "@commonActionClose": {},
+  "commonOperationCancelled": "Cancelled",
+  "@commonOperationCancelled": {},
+  "commonOperationCompleted": "Operation completed",
+  "@commonOperationCompleted": {},
+  "loginSubtitle": "Log in to reply to discussions, receive notifications, and manage your content.",
+  "@loginSubtitle": {},
+  "loginForumAccountTitle": "Forum account",
+  "@loginForumAccountTitle": {},
+  "loginForumAccountSubtitle": "Use your username or email for the current site",
+  "@loginForumAccountSubtitle": {},
+  "loginShowPassword": "Show password",
+  "@loginShowPassword": {},
+  "loginHidePassword": "Hide password",
+  "@loginHidePassword": {},
+  "loginHelpTitle": "Login information",
+  "@loginHelpTitle": {},
+  "loginHelpDescription": "Your credentials are sent only to the current forum. Password login may be unavailable when the site requires CAPTCHA, two-factor authentication, or third-party login.",
+  "@loginHelpDescription": {},
+  "discussionPublishedBy": "{author} published {time}",
+  "@discussionPublishedBy": {
+    "placeholders": {
+      "author": {},
+      "time": {}
+    }
+  },
+  "discussionParticipantCountLabel": "Participants",
+  "@discussionParticipantCountLabel": {},
+  "discussionPublishedAtLabel": "Published",
+  "@discussionPublishedAtLabel": {},
+  "aboutSubtitle": "Product overview, key features, project links, and licenses",
+  "@aboutSubtitle": {},
+  "aboutDescription": "An open-source, cross-platform Flarum client built around local-first reading and incremental synchronization for a fast, consistent forum experience across phones and desktops.",
+  "@aboutDescription": {},
+  "aboutFeaturesSection": "Project introduction",
+  "@aboutFeaturesSection": {},
+  "aboutFeatureSyncTitle": "Local-first incremental sync",
+  "@aboutFeatureSyncTitle": {},
+  "aboutFeatureSyncDescription": "Open cached content immediately and refresh only data that may have changed.",
+  "@aboutFeatureSyncDescription": {},
+  "aboutFeatureInterfaceTitle": "Adaptive interface",
+  "@aboutFeatureInterfaceTitle": {},
+  "aboutFeatureInterfaceDescription": "Navigation and layouts adapt cleanly across phones, tablets, and desktops.",
+  "@aboutFeatureInterfaceDescription": {},
+  "aboutFeatureCommunityTitle": "Complete community workflows",
+  "@aboutFeatureCommunityTitle": {},
+  "aboutFeatureCommunityDescription": "Browse discussions, tags, notifications, and profiles, then publish, reply, react, and manage content.",
+  "@aboutFeatureCommunityDescription": {},
+  "aboutReleaseNotesTitle": "Release notes",
+  "@aboutReleaseNotesTitle": {},
+  "aboutLatestVersionStatus": "You're up to date",
+  "@aboutLatestVersionStatus": {},
+  "aboutUpdateAvailableStatus": "Update available",
+  "@aboutUpdateAvailableStatus": {},
+  "aboutInstalledVersionLabel": "Installed version: {version}",
+  "@aboutInstalledVersionLabel": {
+    "placeholders": {
+      "version": {}
+    }
+  },
+  "aboutProjectDescriptionTitle": "About CodeGrove",
+  "@aboutProjectDescriptionTitle": {},
+  "aboutWebsite": "Official Website",
+  "@aboutWebsite": {},
+  "aboutMaintainer": "Maintainer",
+  "@aboutMaintainer": {},
+  "aboutBilibili": "Bilibili",
+  "@aboutBilibili": {},
+  "aboutBilibiliSubtitle": "Follow us on Bilibili",
+  "@aboutBilibiliSubtitle": {},
+  "aboutUpstreamSection": "Upstream project",
+  "@aboutUpstreamSection": {},
+  "aboutProjectSection": "Project and open source",
+  "@aboutProjectSection": {},
+  "aboutSupportSection": "Open-source licenses",
+  "@aboutSupportSection": {},
+  "aboutLicensesSubtitle": "View open-source licenses for the app and third-party components",
+  "@aboutLicensesSubtitle": {},
+  "devSubtitle": "Diagnostics, data export, debug navigation, and component previews",
+  "@devSubtitle": {},
+  "devToolsSection": "Debug tools",
+  "@devToolsSection": {},
+  "devNavigationTitle": "Page navigation",
+  "@devNavigationTitle": {},
+  "devNavigationSubtitle": "Open test entries for user profiles or discussion details",
+  "@devNavigationSubtitle": {},
+  "devShareLogsTitle": "Share logs",
+  "@devShareLogsTitle": {},
+  "devShareLogsSubtitle": "Export today's application log",
+  "@devShareLogsSubtitle": {},
+  "devInformationSection": "System and client information",
+  "@devInformationSection": {},
+  "devClientInfoTitle": "Client information",
+  "@devClientInfoTitle": {},
+  "devClientInfoSubtitle": "{appName} {version} • {packageName}\n{buildMode} • DB {databaseSchema} • Data {dataVersion} • {settingsCount} settings",
+  "@devClientInfoSubtitle": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      },
+      "packageName": {
+        "type": "String"
+      },
+      "buildMode": {
+        "type": "String"
+      },
+      "databaseSchema": {
+        "type": "int"
+      },
+      "dataVersion": {
+        "type": "int"
+      },
+      "settingsCount": {
+        "type": "int"
+      }
+    }
+  },
+  "devSystemInfoTitle": "System information",
+  "@devSystemInfoTitle": {},
+  "devSystemInfoSubtitle": "{operatingSystem} • {processorCount} CPU • {localeName} • Dart {dartVersion}\n{operatingSystemVersion}",
+  "@devSystemInfoSubtitle": {
+    "placeholders": {
+      "operatingSystem": {
+        "type": "String"
+      },
+      "processorCount": {
+        "type": "int"
+      },
+      "localeName": {
+        "type": "String"
+      },
+      "dartVersion": {
+        "type": "String"
+      },
+      "operatingSystemVersion": {
+        "type": "String"
+      }
+    }
+  },
+  "devStorageInfoTitle": "Storage usage",
+  "@devStorageInfoTitle": {},
+  "devStorageInfoSubtitle": "Total {total} • Support {support} (DB {database}) • Cache {cache}",
+  "@devStorageInfoSubtitle": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      },
+      "support": {
+        "type": "String"
+      },
+      "database": {
+        "type": "String"
+      },
+      "cache": {
+        "type": "String"
+      }
+    }
+  },
+  "devInformationLoadFailed": "Unable to load diagnostic information",
+  "@devInformationLoadFailed": {},
+  "devExportSection": "Data export",
+  "@devExportSection": {},
+  "devExportDatabaseTitle": "Export SQLite database",
+  "@devExportDatabaseTitle": {},
+  "devExportDatabaseSubtitle": "Create and share a consistent snapshot of the local database",
+  "@devExportDatabaseSubtitle": {},
+  "devExportSettingsTitle": "Export local settings",
+  "@devExportSettingsTitle": {},
+  "devExportSettingsSubtitle": "Share local preferences as JSON; credentials and tokens are excluded",
+  "@devExportSettingsSubtitle": {},
+  "devExportFailed": "Failed to export diagnostic data",
+  "@devExportFailed": {},
+  "devApiAddressTitle": "Set API address",
+  "@devApiAddressTitle": {},
+  "devApiAddressDisabledSubtitle": "This debug entry is not enabled yet",
+  "@devApiAddressDisabledSubtitle": {},
+  "devComponentPreviewSection": "Shared component previews",
+  "@devComponentPreviewSection": {},
+  "devUserIdNavigationSubtitle": "Enter a user ID to open the profile page",
+  "@devUserIdNavigationSubtitle": {},
+  "devDiscussionNavigationSubtitle": "Open a temporary discussion detail page",
+  "@devDiscussionNavigationSubtitle": {},
+  "setupConnectSubtitle": "Connect to your Flarum community and save it as the current site after validation",
+  "@setupConnectSubtitle": {},
+  "setupSiteInfoSection": "Site information",
+  "@setupSiteInfoSection": {},
+  "setupSiteAddressHint": "Enter the site home page URL without /api",
+  "@setupSiteAddressHint": {},
+  "setupValidatingSite": "Validating site",
+  "@setupValidatingSite": {},
+  "setupValidateAndContinue": "Validate and continue",
+  "@setupValidateAndContinue": {},
+  "setupApiRequirement": "The site must expose the standard Flarum API. After validation, the forum name and connection status will be shown.",
+  "@setupApiRequirement": {},
+  "setupInitializing": "Initializing",
+  "@setupInitializing": {},
+  "settingsSubtitle": "Manage forums, appearance, and local data",
+  "@settingsSubtitle": {},
+  "settingsAppSection": "App settings",
+  "@settingsAppSection": {},
+  "settingsCommonSubtitle": "Language, updates, cache, and site settings",
+  "@settingsCommonSubtitle": {},
+  "settingsAppearanceSubtitle": "Theme and text size",
+  "@settingsAppearanceSubtitle": {},
+  "settingsSupportSection": "Support",
+  "@settingsSupportSection": {},
+  "settingsAboutSubtitle": "Version, project links, and licenses",
+  "@settingsAboutSubtitle": {},
+  "settingsDeveloperSubtitle": "Debug tools, log export, and component previews",
+  "@settingsDeveloperSubtitle": {},
+  "settingsCommonPageSubtitle": "Manage language, update policy, cache, and the current forum site",
+  "@settingsCommonPageSubtitle": {},
+  "settingsBehaviorSection": "App behavior",
+  "@settingsBehaviorSection": {},
+  "settingsCacheSubtitle": "View storage usage and manage local data, image caches, and temporary files",
+  "@settingsCacheSubtitle": {},
+  "dataStorageTotalSize": "Total storage: {size}",
+  "@dataStorageTotalSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "dataStorageBreakdown": "App data {data} (database {database}) · cache and temporary files {cache}",
+  "@dataStorageBreakdown": {
+    "placeholders": {
+      "data": {
+        "type": "String"
+      },
+      "database": {
+        "type": "String"
+      },
+      "cache": {
+        "type": "String"
+      }
+    }
+  },
+  "dataStorageAppFilesSection": "Application files",
+  "@dataStorageAppFilesSection": {},
+  "dataStorageDatabaseTitle": "Local database",
+  "@dataStorageDatabaseTitle": {},
+  "dataStorageDatabaseDescription": "SQLite data, indexes, and editor drafts; synced records can be cleared by category above",
+  "@dataStorageDatabaseDescription": {},
+  "dataStorageSettingsTitle": "Settings and account metadata",
+  "@dataStorageSettingsTitle": {},
+  "dataStorageSettingsDescription": "Preferences and session metadata retained by the app",
+  "@dataStorageSettingsDescription": {},
+  "dataStorageLogsTitle": "Application logs",
+  "@dataStorageLogsTitle": {},
+  "dataStorageLogsDescription": "Diagnostic logs created by CodeGrove",
+  "@dataStorageLogsDescription": {},
+  "dataStorageExportsTitle": "Temporary exports",
+  "@dataStorageExportsTitle": {},
+  "dataStorageExportsDescription": "Temporary database and settings files created for sharing",
+  "@dataStorageExportsDescription": {},
+  "settingsForumSection": "Forum site",
+  "@settingsForumSection": {},
+  "cacheDataManagementSubtitle": "Clear locally persisted data by category",
+  "@cacheDataManagementSubtitle": {},
+  "cacheLocalDataCount": "Local data · {count} records",
+  "@cacheLocalDataCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "cacheCategorySummary": "{count} · {description}",
+  "@cacheCategorySummary": {
+    "placeholders": {
+      "count": {},
+      "description": {}
+    }
+  },
+  "cacheClearCategoryConfirm": "Clear “{label}”?",
+  "@cacheClearCategoryConfirm": {
+    "placeholders": {
+      "label": {}
+    }
+  },
+  "settingsPersonalizeSubtitle": "Adjust theme mode and interface text size",
+  "@settingsPersonalizeSubtitle": {},
+  "settingsButtonGroupIconOnly": "Show icons only in button groups",
+  "@settingsButtonGroupIconOnly": {},
+  "settingsButtonGroupIconOnlyDesc": "Always hide labels in page switchers and identify actions through icons and tooltips",
+  "@settingsButtonGroupIconOnlyDesc": {},
+  "settingsShowDiscussionExcerpt": "Show discussion summaries",
+  "@settingsShowDiscussionExcerpt": {},
+  "settingsShowDiscussionExcerptDesc": "Cache and sync first-post content for list summaries. Disable to reduce requests and parsing.",
+  "@settingsShowDiscussionExcerptDesc": {},
+  "settingsButtonGroupAlignment": "Button group alignment",
+  "@settingsButtonGroupAlignment": {},
+  "settingsButtonGroupAlignmentAuto": "Automatic",
+  "@settingsButtonGroupAlignmentAuto": {},
+  "settingsButtonGroupAlignmentLeading": "Leading",
+  "@settingsButtonGroupAlignmentLeading": {},
+  "settingsButtonGroupAlignmentCentered": "Centered",
+  "@settingsButtonGroupAlignmentCentered": {},
+  "settingsFontScaleCompactDesc": "Compact, suitable for displaying more content",
+  "@settingsFontScaleCompactDesc": {},
+  "settingsFontScaleLargeDesc": "Larger, improves readability of body text and controls",
+  "@settingsFontScaleLargeDesc": {},
+  "settingsFontScaleStandardDesc": "Standard size for most phone screens",
+  "@settingsFontScaleStandardDesc": {},
+  "settingsFontPreviewText": "CodeGrove text preview",
+  "@settingsFontPreviewText": {},
+  "themeListSubtitle": "Browse all tags and select a category to view its introduction and latest discussions.",
+  "@themeListSubtitle": {},
+  "themeDiscussionCount": "{count} discussions",
+  "@themeDiscussionCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "notificationClearAllConfirm": "Clear all notifications?",
+  "@notificationClearAllConfirm": {},
+  "editorLinkTextPlaceholder": "text",
+  "@editorLinkTextPlaceholder": {},
+  "homeFeedSyncingDiscussions": "Syncing discussions...",
+  "@homeFeedSyncingDiscussions": {},
+  "homeFeedSyncingExcerpts": "Updating discussion excerpts...",
+  "@homeFeedSyncingExcerpts": {},
+  "discussionPinnedLabel": "Pinned discussion",
+  "@discussionPinnedLabel": {},
+  "discussionUnpinnedLabel": "Unpinned discussion",
+  "@discussionUnpinnedLabel": {},
+  "discussionSuperPinnedLabel": "Super-pinned discussion",
+  "@discussionSuperPinnedLabel": {},
+  "discussionSuperUnpinnedLabel": "Removed super pin",
+  "@discussionSuperUnpinnedLabel": {},
+  "discussionLockedLabel": "Discussion locked",
+  "@discussionLockedLabel": {},
+  "discussionUnlockedLabel": "Discussion unlocked",
+  "@discussionUnlockedLabel": {},
+  "backToTopTooltip": "Back to top",
+  "@backToTopTooltip": {},
+  "notificationNewPostDesc": "New reply: {content}",
+  "@notificationNewPostDesc": {
+    "placeholders": {
+      "content": {}
+    }
+  },
+  "editorSaveDraft": "Save draft",
+  "@editorSaveDraft": {},
+  "editorDraftSaved": "Draft saved locally",
+  "@editorDraftSaved": {},
+  "editorDraftRestored": "Local draft restored",
+  "@editorDraftRestored": {},
+  "editorBrowseDrafts": "Browse drafts",
+  "@editorBrowseDrafts": {},
+  "editorDraftListTitle": "Local drafts",
+  "@editorDraftListTitle": {},
+  "editorDraftListSubtitle": "Choose a draft to continue editing.",
+  "@editorDraftListSubtitle": {},
+  "editorNoDrafts": "No saved drafts",
+  "@editorNoDrafts": {},
+  "editorDraftSavedAt": "Saved {time}",
+  "@editorDraftSavedAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "editorDeleteDraft": "Delete draft",
+  "@editorDeleteDraft": {},
+  "editorUntitledDraft": "Untitled draft",
+  "@editorUntitledDraft": {},
+  "editorDraftLoadFailed": "Failed to load local drafts",
+  "@editorDraftLoadFailed": {},
+  "editorDraftEmpty": "Enter some content before saving a draft",
+  "@editorDraftEmpty": {},
+  "editorDraftSaveFailed": "Failed to save the draft",
+  "@editorDraftSaveFailed": {},
+  "editorDraftDeleteFailed": "Failed to delete the draft",
+  "@editorDraftDeleteFailed": {},
+  "postEventUnsupported": "Unsupported status ({type})",
+  "@postEventUnsupported": {
+    "placeholders": {
+      "type": {}
+    }
+  },
+  "settingsKeepStickyDiscussionsOnTop": "Keep pinned discussions on top",
+  "@settingsKeepStickyDiscussionsOnTop": {},
+  "settingsKeepStickyDiscussionsOnTopDesc": "Keep locally cached pinned discussions above the feed until the server unpins or deletes them.",
+  "@settingsKeepStickyDiscussionsOnTopDesc": {},
+  "settingsUseSystemProxy": "Follow system proxy",
+  "@settingsUseSystemProxy": {},
+  "settingsUseSystemProxyDesc": "Off by default: the app connects to the forum directly. Turn on only if you need a proxy to reach it. Restart the app after changing.",
+  "@settingsUseSystemProxyDesc": {},
+  "postReplyContentUnavailable": "Reply content unavailable",
+  "@postReplyContentUnavailable": {},
+  "pointsTitle": "Points",
+  "@pointsTitle": {},
+  "pointsSubtitle": "Earn points and redeem decorations",
+  "@pointsSubtitle": {},
+  "pointsLoginRequiredTitle": "Sign in to view points",
+  "@pointsLoginRequiredTitle": {},
+  "pointsLoginRequiredTips": "Points, shop and trading require a signed-in account.",
+  "@pointsLoginRequiredTips": {},
+  "pointsLoadFailedTitle": "Failed to load points",
+  "@pointsLoadFailedTitle": {},
+  "pointsLoadFailedTips": "Pull down to try again later.",
+  "@pointsLoadFailedTips": {},
+  "pointsExtensionMissingTips": "The points extension is not enabled on this forum.",
+  "@pointsExtensionMissingTips": {},
+  "pointsNetworkErrorTips": "Network error. Check your connection and try again.",
+  "@pointsNetworkErrorTips": {},
+  "pointsTabOverview": "Overview",
+  "@pointsTabOverview": {},
+  "pointsTabShop": "Shop",
+  "@pointsTabShop": {},
+  "pointsTabOwned": "My items",
+  "@pointsTabOwned": {},
+  "pointsTabTrades": "Trades",
+  "@pointsTabTrades": {},
+  "pointsBalanceTitle": "Available points",
+  "@pointsBalanceTitle": {},
+  "pointsMyNameStyle": "My name style",
+  "@pointsMyNameStyle": {},
+  "pointsLifetime": "Lifetime points",
+  "@pointsLifetime": {},
+  "pointsOwnedCount": "Owned",
+  "@pointsOwnedCount": {},
+  "pointsHowToEarn": "How to earn points",
+  "@pointsHowToEarn": {},
+  "pointsSystemDisabled": "The points system is currently disabled.",
+  "@pointsSystemDisabled": {},
+  "pointsAutoAwardsDisabled": "Automatic awards are off; points are granted manually by admins.",
+  "@pointsAutoAwardsDisabled": {},
+  "pointsNoEarningRules": "No earning rules are currently available.",
+  "@pointsNoEarningRules": {},
+  "pointsRuleDiscussion": "Start a discussion",
+  "@pointsRuleDiscussion": {},
+  "pointsRulePost": "Post a reply",
+  "@pointsRulePost": {},
+  "pointsRuleDailyLogin": "Daily login",
+  "@pointsRuleDailyLogin": {},
+  "pointsRuleRegistration": "Registration bonus",
+  "@pointsRuleRegistration": {},
+  "pointsRuleLikeReceived": "Receive a like",
+  "@pointsRuleLikeReceived": {},
+  "pointsRuleLikeGiven": "Give a like",
+  "@pointsRuleLikeGiven": {},
+  "pointsEquippedSection": "Equipped",
+  "@pointsEquippedSection": {},
+  "pointsNoneEquipped": "No decorations equipped yet",
+  "@pointsNoneEquipped": {},
+  "pointsEquipped": "Equipped",
+  "@pointsEquipped": {},
+  "pointsOwned": "Owned",
+  "@pointsOwned": {},
+  "pointsSoldOut": "Sold out",
+  "@pointsSoldOut": {},
+  "pointsUnavailable": "Unavailable",
+  "@pointsUnavailable": {},
+  "pointsTypeAvatar": "Avatar frames",
+  "@pointsTypeAvatar": {},
+  "pointsTypeName": "Name styles",
+  "@pointsTypeName": {},
+  "pointsTypeCover": "Covers",
+  "@pointsTypeCover": {},
+  "pointsTypeTitle": "Titles",
+  "@pointsTypeTitle": {},
+  "pointsTypePostHighlight": "Post highlights",
+  "@pointsTypePostHighlight": {},
+  "pointsTypeGroupOffer": "Group offers",
+  "@pointsTypeGroupOffer": {},
+  "pointsShopUnavailableTitle": "Shop is not available",
+  "@pointsShopUnavailableTitle": {},
+  "pointsShopUnavailableTips": "The shop is disabled by admins, or your group has no purchase permission.",
+  "@pointsShopUnavailableTips": {},
+  "pointsShopEmptyTitle": "No items yet",
+  "@pointsShopEmptyTitle": {},
+  "pointsShopEmptyTips": "Nothing is on sale in this category yet. Check back later.",
+  "@pointsShopEmptyTips": {},
+  "pointsOwnedEmptyTitle": "No items yet",
+  "@pointsOwnedEmptyTitle": {},
+  "pointsOwnedEmptyTips": "Buy decorations in the shop and they will show up here.",
+  "@pointsOwnedEmptyTips": {},
+  "pointsSectionEmptyTitle": "Nothing here yet",
+  "@pointsSectionEmptyTitle": {},
+  "pointsSectionEmptyTips": "This section is empty for now. Check back later.",
+  "@pointsSectionEmptyTips": {},
+  "pointsTradeUnavailableTitle": "Trading is not available",
+  "@pointsTradeUnavailableTitle": {},
+  "pointsTradeUnavailableTips": "Trading is disabled by admins, or your group has no trading permission.",
+  "@pointsTradeUnavailableTips": {},
+  "pointsTradeEmptyTitle": "No trades yet",
+  "@pointsTradeEmptyTitle": {},
+  "pointsTradeEmptyTips": "Trades are started from another user's profile page.",
+  "@pointsTradeEmptyTips": {},
+  "pointsTradeNew": "New trade",
+  "@pointsTradeNew": {},
+  "pointsTradeNewBody": "Enter the other user's ID to start a trade. You can then set the points and items each side offers.",
+  "@pointsTradeNewBody": {},
+  "pointsTradeRecipientLabel": "Recipient user ID",
+  "@pointsTradeRecipientLabel": {},
+  "pointsTradeRecipientHint": "e.g. 42",
+  "@pointsTradeRecipientHint": {},
+  "pointsTradeOpenSection": "In progress",
+  "@pointsTradeOpenSection": {},
+  "pointsTradeHistorySection": "History",
+  "@pointsTradeHistorySection": {},
+  "pointsTradeWith": "Trade with {name}",
+  "@pointsTradeWith": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "pointsTradeStatusPending": "Pending",
+  "@pointsTradeStatusPending": {},
+  "pointsTradeStatusBothAccepted": "Both accepted",
+  "@pointsTradeStatusBothAccepted": {},
+  "pointsTradeStatusWaitingOther": "Waiting for the other side",
+  "@pointsTradeStatusWaitingOther": {},
+  "pointsTradeStatusYourTurn": "Your turn to accept",
+  "@pointsTradeStatusYourTurn": {},
+  "pointsTradeStatusCompleted": "Completed",
+  "@pointsTradeStatusCompleted": {},
+  "pointsTradeStatusCancelled": "Cancelled",
+  "@pointsTradeStatusCancelled": {},
+  "pointsTradeYouGive": "You give",
+  "@pointsTradeYouGive": {},
+  "pointsTradeYouGet": "You get",
+  "@pointsTradeYouGet": {},
+  "pointsTradeCancelAction": "Cancel trade",
+  "@pointsTradeCancelAction": {},
+  "pointsTradeAcceptAction": "Accept",
+  "@pointsTradeAcceptAction": {},
+  "pointsTradeAcceptedAction": "Accepted",
+  "@pointsTradeAcceptedAction": {},
+  "pointsTradeFinalizeAction": "Finalize",
+  "@pointsTradeFinalizeAction": {},
+  "pointsTradeActionSuccess": "Done",
+  "@pointsTradeActionSuccess": {},
+  "pointsTradeNotFound": "Trade not found. It may have been cancelled.",
+  "@pointsTradeNotFound": {},
+  "pointsTradeDetailTitle": "Trade with {name}",
+  "@pointsTradeDetailTitle": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "pointsBuyAction": "Buy",
+  "@pointsBuyAction": {},
+  "pointsEquipAction": "Equip",
+  "@pointsEquipAction": {},
+  "pointsUnequipAction": "Unequip",
+  "@pointsUnequipAction": {},
+  "pointsEquipSuccess": "Equipped",
+  "@pointsEquipSuccess": {},
+  "pointsUnequipSuccess": "Unequipped",
+  "@pointsUnequipSuccess": {},
+  "pointsBuySuccess": "Purchase successful",
+  "@pointsBuySuccess": {},
+  "pointsBuyConfirmTitle": "Confirm purchase",
+  "@pointsBuyConfirmTitle": {},
+  "pointsPrice": "Price",
+  "@pointsPrice": {},
+  "pointsBalanceAfter": "Balance after purchase",
+  "@pointsBalanceAfter": {},
+  "pointsStockRemaining": "{count} left",
+  "@pointsStockRemaining": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "pointsAvailableFrom": "Available from {date}",
+  "@pointsAvailableFrom": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "pointsAvailableUntil": "Available until {date}",
+  "@pointsAvailableUntil": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "pointsClaimCount": "{claimed} / {total} claimed",
+  "@pointsClaimCount": {
+    "placeholders": {
+      "claimed": {},
+      "total": {}
+    }
+  },
+  "pointsGroupRestricted": "Restricted to specific groups",
+  "@pointsGroupRestricted": {},
+  "pointsTierConfirmTitle": "Purchase group offer",
+  "@pointsTierConfirmTitle": {},
+  "pointsTierConfirmBody": "You will join the group \"{group}\" after purchase. Continue?",
+  "@pointsTierConfirmBody": {
+    "placeholders": {
+      "group": {}
+    }
+  },
+  "pointsTierAutoAt": "Auto-promote at {points} lifetime points",
+  "@pointsTierAutoAt": {
+    "placeholders": {
+      "points": {}
+    }
+  },
+  "pointsTierProgress": "{current} / {required}",
+  "@pointsTierProgress": {
+    "placeholders": {
+      "current": {},
+      "required": {}
+    }
+  },
+  "pointsTierBuySuccess": "Joined the group",
+  "@pointsTierBuySuccess": {},
+  "pointsErrInsufficientBalance": "Insufficient points",
+  "@pointsErrInsufficientBalance": {},
+  "pointsErrSoldOut": "Sold out",
+  "@pointsErrSoldOut": {},
+  "pointsErrExpired": "This item has expired",
+  "@pointsErrExpired": {},
+  "pointsErrNotYetAvailable": "This item is not available yet",
+  "@pointsErrNotYetAvailable": {},
+  "pointsErrGroupRestricted": "Your group cannot purchase this",
+  "@pointsErrGroupRestricted": {},
+  "pointsErrDisabled": "This feature is disabled by admins",
+  "@pointsErrDisabled": {},
+  "pointsErrItemEquipped": "This item is currently equipped",
+  "@pointsErrItemEquipped": {},
+  "pointsErrNotOwned": "You do not own this item",
+  "@pointsErrNotOwned": {},
+  "pointsErrCannotTradeWithSelf": "You cannot trade with yourself",
+  "@pointsErrCannotTradeWithSelf": {},
+  "pointsErrUserNotFound": "User not found",
+  "@pointsErrUserNotFound": {},
+  "pointsErrDuplicateItem": "The same item cannot be offered by both sides",
+  "@pointsErrDuplicateItem": {},
+  "pointsErrTooMany": "Too many items offered",
+  "@pointsErrTooMany": {},
+  "pointsErrTradeExists": "You already have an open trade with this user",
+  "@pointsErrTradeExists": {},
+  "pointsErrUnknown": "Something went wrong. Please try again later.",
+  "@pointsErrUnknown": {},
+  "moreTitle": "More",
+  "@moreTitle": {},
+  "moreSubtitle": "Points and extensions",
+  "@moreSubtitle": {},
+  "moreSectionFeatures": "Features",
+  "@moreSectionFeatures": {},
+  "moreSectionExtensions": "Extensions",
+  "@moreSectionExtensions": {},
+  "moreNoExtensions": "No extension features are available on this forum",
+  "@moreNoExtensions": {},
+  "moreCalendarTitle": "Calendar",
+  "@moreCalendarTitle": {},
+  "moreCalendarSubtitle": "Browse community events and schedules",
+  "@moreCalendarSubtitle": {},
+  "moreVerifiedTitle": "Verification",
+  "@moreVerifiedTitle": {},
+  "moreVerifiedSubtitle": "What verified badges mean and how to apply",
+  "@moreVerifiedSubtitle": {},
+  "moreDigestTitle": "Email digest",
+  "@moreDigestTitle": {},
+  "moreDigestSubtitle": "Choose how often you receive community updates",
+  "@moreDigestSubtitle": {},
+  "calendarNewEvent": "New event",
+  "@calendarNewEvent": {},
+  "calendarLoadFailedTitle": "Couldn't load the calendar",
+  "@calendarLoadFailedTitle": {},
+  "calendarLoadFailedTips": "Check your connection and pull down to retry",
+  "@calendarLoadFailedTips": {},
+  "calendarExtensionMissingTips": "The calendar extension is not enabled on this forum",
+  "@calendarExtensionMissingTips": {},
+  "calendarEventsOn": "Events on {date}",
+  "@calendarEventsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarNoEventsOnDay": "No events on this day",
+  "@calendarNoEventsOnDay": {},
+  "calendarEmptyTitle": "No upcoming events",
+  "@calendarEmptyTitle": {},
+  "calendarEmptyTips": "New events will show up here",
+  "@calendarEmptyTips": {},
+  "calendarToday": "Today",
+  "@calendarToday": {},
+  "calendarViewMonth": "Month",
+  "@calendarViewMonth": {},
+  "calendarViewList": "List",
+  "@calendarViewList": {},
+  "calendarPreviousMonth": "Previous month",
+  "@calendarPreviousMonth": {},
+  "calendarNextMonth": "Next month",
+  "@calendarNextMonth": {},
+  "calendarCategoryAll": "All",
+  "@calendarCategoryAll": {},
+  "calendarCelebrationsTitle": "Celebrations",
+  "@calendarCelebrationsTitle": {},
+  "calendarBirthday": "Birthday",
+  "@calendarBirthday": {},
+  "calendarAnniversaryYears": "{years}-year anniversary",
+  "@calendarAnniversaryYears": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarUntitledEvent": "Untitled event",
+  "@calendarUntitledEvent": {},
+  "calendarEventCancelled": "Cancelled",
+  "@calendarEventCancelled": {},
+  "calendarOpenLink": "Open link",
+  "@calendarOpenLink": {},
+  "calendarOpenDiscussionFailed": "Couldn't open the linked discussion",
+  "@calendarOpenDiscussionFailed": {},
+  "calendarOpenLinkFailed": "Couldn't open this link",
+  "@calendarOpenLinkFailed": {},
+  "postReactionPickerTitle": "Reactions",
+  "postReactionRemove": "Remove my reaction",
+  "postReactionTotalCount": "{count} reactions",
+  "@postReactionTotalCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "postReactionEmptyHint": "Be the first to react",
+  "postReactionUnavailable": "Reactions are not available right now",
+  "postBestAnswerBadge": "Best answer",
+  "postPendingApprovalBadge": "Pending approval",
+  "postActionReact": "React",
+  "postActionSetBestAnswer": "Mark as best answer",
+  "postActionUnsetBestAnswer": "Unmark best answer",
+  "postActionApprove": "Approve",
+  "postActionFlag": "Report",
+  "postActionUnlock": "Unlock",
+  "postFlagSheetTitle": "Report this post",
+  "postFlagSheetSubtitle": "Tell the moderators what's wrong. They will review it as soon as possible.",
+  "postFlagReasonOffTopic": "Off-topic",
+  "postFlagReasonOffTopicDesc": "Not relevant to this discussion",
+  "postFlagReasonInappropriate": "Inappropriate",
+  "postFlagReasonInappropriateDesc": "Offensive, abusive, or hateful",
+  "postFlagReasonSpam": "Spam",
+  "postFlagReasonSpamDesc": "Advertising or irrelevant promotion",
+  "postFlagReasonIllegal": "Illegal",
+  "postFlagReasonIllegalDesc": "Breaks the law",
+  "postFlagReasonOther": "Other",
+  "postFlagReasonOtherDesc": "Please explain below",
+  "postFlagDetailHint": "Additional details (required for \"Other\")",
+  "postFlagDetailRequired": "Please describe the problem",
+  "discussionLockedNotice": "This discussion is locked. New replies are disabled.",
+  "postReactionFailedTitle": "Reaction failed",
+  "postReactionFailedNetwork": "Could not update your reaction. Please try again.",
+  "postApproveFailedTitle": "Approval failed",
+  "postApproveFailedNetwork": "Could not approve this post. Please try again.",
+  "postApproveSuccess": "Post approved",
+  "postFlagFailedTitle": "Report failed",
+  "postFlagFailedNetwork": "Could not send your report. Please try again.",
+  "postFlagSuccess": "Report submitted. Thank you!",
+  "postBestAnswerFailedTitle": "Update failed",
+  "postBestAnswerFailedNetwork": "Could not update the best answer. Please try again.",
+  "postBestAnswerSuccess": "Marked as best answer",
+  "postBestAnswerRemoved": "Best answer removed",
+  "postLockFailedTitle": "Lock update failed",
+  "postLockFailedNetwork": "Could not change the lock state. Please try again.",
+  "userDigestDaily": "Daily",
+  "@userDigestDaily": {
+    "description": "Task #11a user profile extension: userDigestDaily"
+  },
+  "userDigestWeekly": "Weekly",
+  "@userDigestWeekly": {
+    "description": "Task #11a user profile extension: userDigestWeekly"
+  },
+  "userDigestMonthly": "Monthly",
+  "@userDigestMonthly": {
+    "description": "Task #11a user profile extension: userDigestMonthly"
+  },
+  "userReferralCountLabel": "Invites",
+  "@userReferralCountLabel": {
+    "description": "Task #11a user profile extension: userReferralCountLabel"
+  },
+  "userBestAnswerCountLabel": "Best answers",
+  "@userBestAnswerCountLabel": {
+    "description": "Task #11a user profile extension: userBestAnswerCountLabel"
+  },
+  "userFieldVerified": "Verification",
+  "@userFieldVerified": {
+    "description": "Task #11a user profile extension: userFieldVerified"
+  },
+  "userFieldBirthday": "Birthday",
+  "@userFieldBirthday": {
+    "description": "Task #11a user profile extension: userFieldBirthday"
+  },
+  "userFieldUploads": "Uploads",
+  "@userFieldUploads": {
+    "description": "Task #11a user profile extension: userFieldUploads"
+  },
+  "userFieldDigest": "Email digest",
+  "@userFieldDigest": {
+    "description": "Task #11a user profile extension: userFieldDigest"
+  },
+  "userVerifyRequestTitle": "Verification",
+  "@userVerifyRequestTitle": {
+    "description": "Task #11a user profile extension: userVerifyRequestTitle"
+  },
+  "userVerifyRequestConfirm": "Send a verification request to the forum staff? They will review your profile and get back to you.",
+  "@userVerifyRequestConfirm": {
+    "description": "Task #11a user profile extension: userVerifyRequestConfirm"
+  },
+  "userVerifyRequestSuccess": "Verification request sent",
+  "@userVerifyRequestSuccess": {
+    "description": "Task #11a user profile extension: userVerifyRequestSuccess"
+  },
+  "userVerifyRequestFailed": "Could not send the verification request. Please try again.",
+  "@userVerifyRequestFailed": {
+    "description": "Task #11a user profile extension: userVerifyRequestFailed"
+  },
+  "userVerifyRequestPending": "Your request is pending review",
+  "@userVerifyRequestPending": {
+    "description": "Task #11a user profile extension: userVerifyRequestPending"
+  },
+  "userVerifyRequestHint": "Verified members get a badge next to their name.",
+  "@userVerifyRequestHint": {
+    "description": "Task #11a user profile extension: userVerifyRequestHint"
+  },
+  "userVerifyRequestAction": "Request",
+  "@userVerifyRequestAction": {
+    "description": "Task #11a user profile extension: userVerifyRequestAction"
+  },
+  "verifiedEmptyTitle": "No verification tiers",
+  "@verifiedEmptyTitle": {
+    "description": "Task #11b verified/digest pages: verifiedEmptyTitle"
+  },
+  "verifiedEmptyTips": "The forum has not configured any verification tiers yet.",
+  "@verifiedEmptyTips": {
+    "description": "Task #11b verified/digest pages: verifiedEmptyTips"
+  },
+  "verifiedIntroTitle": "About verification",
+  "@verifiedIntroTitle": {
+    "description": "Task #11b verified/digest pages: verifiedIntroTitle"
+  },
+  "verifiedIntroBody": "This forum offers {count} verification tier(s). Verified members get a badge next to their name.",
+  "@verifiedIntroBody": {
+    "description": "Task #11b verified/digest pages: verifiedIntroBody",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "verifiedIntroTooltipHint": "Tap a badge on a member's profile to see what it means.",
+  "@verifiedIntroTooltipHint": {
+    "description": "Task #11b verified/digest pages: verifiedIntroTooltipHint"
+  },
+  "verifiedTierBadgeEnabled": "Badge shown next to name",
+  "@verifiedTierBadgeEnabled": {
+    "description": "Task #11b verified/digest pages: verifiedTierBadgeEnabled"
+  },
+  "verifiedTierCurrent": "Current",
+  "@verifiedTierCurrent": {
+    "description": "Task #11b verified/digest pages: verifiedTierCurrent"
+  },
+  "verifiedLearnMore": "Learn more",
+  "@verifiedLearnMore": {
+    "description": "Task #11b verified/digest pages: verifiedLearnMore"
+  },
+  "digestLoginRequiredTitle": "Sign in required",
+  "@digestLoginRequiredTitle": {
+    "description": "Task #11b verified/digest pages: digestLoginRequiredTitle"
+  },
+  "digestLoginRequiredTips": "Sign in to manage your email digest settings.",
+  "@digestLoginRequiredTips": {
+    "description": "Task #11b verified/digest pages: digestLoginRequiredTips"
+  },
+  "digestUnavailableTitle": "Digest unavailable",
+  "@digestUnavailableTitle": {
+    "description": "Task #11b verified/digest pages: digestUnavailableTitle"
+  },
+  "digestUnavailableTips": "The forum has not enabled any digest frequency.",
+  "@digestUnavailableTips": {
+    "description": "Task #11b verified/digest pages: digestUnavailableTips"
+  },
+  "digestSectionFrequency": "Frequency",
+  "@digestSectionFrequency": {
+    "description": "Task #11b verified/digest pages: digestSectionFrequency"
+  },
+  "digestDailyDescription": "A summary of new activity every day",
+  "@digestDailyDescription": {
+    "description": "Task #11b verified/digest pages: digestDailyDescription"
+  },
+  "digestWeeklyDescription": "A summary of new activity every week",
+  "@digestWeeklyDescription": {
+    "description": "Task #11b verified/digest pages: digestWeeklyDescription"
+  },
+  "digestMonthlyDescription": "A summary of new activity every month",
+  "@digestMonthlyDescription": {
+    "description": "Task #11b verified/digest pages: digestMonthlyDescription"
+  },
+  "digestOptionOff": "Off",
+  "@digestOptionOff": {
+    "description": "Task #11b verified/digest pages: digestOptionOff"
+  },
+  "digestOptionOffDescription": "Don't send me digest emails",
+  "@digestOptionOffDescription": {
+    "description": "Task #11b verified/digest pages: digestOptionOffDescription"
+  },
+  "digestSaving": "Saving…",
+  "@digestSaving": {
+    "description": "Task #11b verified/digest pages: digestSaving"
+  },
+  "digestSaved": "Digest settings saved",
+  "@digestSaved": {
+    "description": "Task #11b verified/digest pages: digestSaved"
+  },
+  "digestDisabled": "Email digest turned off",
+  "@digestDisabled": {
+    "description": "Task #11b verified/digest pages: digestDisabled"
+  },
+  "digestSaveFailed": "Could not save digest settings. Please try again.",
+  "@digestSaveFailed": {
+    "description": "Task #11b verified/digest pages: digestSaveFailed"
+  },
+  "digestStatusOn": "Email digest is on",
+  "@digestStatusOn": {
+    "description": "Task #11b verified/digest pages: digestStatusOn"
+  },
+  "digestStatusOff": "Email digest is off",
+  "@digestStatusOff": {
+    "description": "Task #11b verified/digest pages: digestStatusOff"
+  },
+  "digestIntroBody": "Receive a periodic email summarizing new discussions and replies from this forum.",
+  "@digestIntroBody": {
+    "description": "Task #11b verified/digest pages: digestIntroBody"
+  },
+  "registerTitle": "Create Account",
+  "registerSubtitle": "Join the forum to reply to discussions and manage your content.",
+  "registerPanelTitle": "New account",
+  "registerPanelSubtitle": "Fill in the details below to sign up",
+  "registerUsernameLabel": "Username",
+  "registerUsernameHint": "3–30 characters: letters, numbers, _ . -",
+  "registerUsernameRequired": "Please enter a username",
+  "registerUsernameLength": "Username must be 3–30 characters",
+  "registerUsernameFormat": "Only letters, numbers, _ . - are allowed",
+  "registerEmailLabel": "Email",
+  "registerEmailHint": "Used for login and notifications",
+  "registerEmailRequired": "Please enter an email address",
+  "registerEmailFormat": "Please enter a valid email address",
+  "registerNicknameLabel": "Nickname",
+  "registerNicknameHint": "Displayed instead of your username",
+  "registerNicknameRequired": "Please enter a nickname",
+  "registerInviteCodeLabel": "Invite Code",
+  "registerInviteCodeLabelRequired": "Invite Code *",
+  "registerInviteCodeHint": "8-character code from a member",
+  "registerInviteCodeRequired": "An invite code is required to register",
+  "registerPasswordLabel": "Password",
+  "registerPasswordHint": "At least 8 characters",
+  "registerPasswordRequired": "Please enter a password",
+  "registerPasswordLength": "Password must be at least 8 characters",
+  "registerConfirmPasswordLabel": "Confirm Password",
+  "registerPasswordMismatch": "Passwords do not match",
+  "registerButton": "Sign Up",
+  "registerSuccessTitle": "Account created",
+  "registerSuccessLoginManually": "Your account has been created, but automatic sign-in failed. Please log in with your new credentials.",
+  "registerFailed": "Registration failed",
+  "registerFailedNetwork": "Could not reach the forum. Check your connection and try again.",
+  "registerFailedClosed": "Registration is currently closed on this forum.",
+  "registerTurnstileTitle": "Verification required",
+  "registerTurnstileUnsupported": "This forum requires a Cloudflare Turnstile check to sign up. The app can't complete it yet — please register on the website, then log in here.",
+  "registerOpenWeb": "Open Website",
+  "registerHelpTitle": "About registration",
+  "registerHelpDescription": "Your details are sent only to the current forum. You'll be signed in automatically after signing up.",
+  "forgotPasswordTitle": "Reset Password",
+  "forgotPasswordSubtitle": "We'll email you a link to set a new password.",
+  "forgotPasswordEmailLabel": "Email",
+  "forgotPasswordEmailHint": "The email you registered with",
+  "forgotPasswordEmailRequired": "Please enter your email address",
+  "forgotPasswordButton": "Send Reset Link",
+  "forgotPasswordSentTitle": "Check your inbox",
+  "forgotPasswordSentBody": "If an account exists for that email, a password reset link is on its way. The link expires after a while.",
+  "forgotPasswordFailed": "Could not send reset link",
+  "forgotPasswordFailedNetwork": "Could not reach the forum. Check your connection and try again.",
+  "forgotPasswordTurnstileUnsupported": "This forum requires a Cloudflare Turnstile check to reset a password. The app can't complete it yet — please use the website instead.",
+  "forgotPasswordBackToLogin": "Back to Login",
+  "loginForgotPassword": "Forgot Password?",
+  "loginTurnstileUnsupported": "This forum requires a Cloudflare Turnstile check to sign in. The app can't complete it yet — please use the website instead.",
+  "verifyRequestIntro": "Tell us why your account should be verified. An administrator will review your request.",
+  "verifyRequestReasonLabel": "Why should this account be verified?",
+  "verifyRequestReasonHint": "Optional — share context that might help (notable role, public profile, organization, etc.)",
+  "verifyRequestReasonOptional": "Optional, up to {max} characters. A clear reason speeds up review.",
+  "@verifyRequestReasonOptional": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "verifyRequestReasonTooLong": "Reason is too long (max {max} characters).",
+  "@verifyRequestReasonTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "verifyRequestDocumentTypeLabel": "Document type",
+  "verifyRequestDocumentLabel": "Identity document",
+  "verifyRequestDocumentHelp": "PNG, JPG, WEBP or PDF · max 8 MB. Only administrators can see it.",
+  "verifyRequestDocumentChoose": "Click to choose a document",
+  "verifyRequestDocumentAttached": "Document attached",
+  "verifyRequestDocumentUploading": "Uploading document…",
+  "verifyRequestDocumentRemove": "Remove document",
+  "verifyRequestDocumentRequired": "An identity document is required.",
+  "verifyRequestDocumentTooLarge": "Document is too large (max 8 MB).",
+  "verifyRequestDocumentPickFailed": "Could not read the selected file. Please try another one.",
+  "verifyRequestDocumentUploadFailed": "Upload failed. Please try again.",
+  "verifyRequestRequiredMark": "Required",
+  "verifyRequestSubmit": "Submit request",
+  "commonActionBack": "Back",
+  "settingsAccountSection": "Account",
+  "calendarEventDetailTitle": "Event details",
+  "calendarEventTimeLabel": "Time",
+  "calendarEventLocationLabel": "Location",
+  "calendarEventCategoryLabel": "Category",
+  "calendarEventOrganizerLabel": "Organizer",
+  "calendarEventAttendeesLabel": "Attendees",
+  "calendarEventAttendeesCount": "{count} attending",
+  "@calendarEventAttendeesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarEventDescriptionLabel": "About this event",
+  "calendarEventOpenDiscussion": "Open discussion",
+  "calendarEventAllDay": "All day",
+  "calendarEventStatusUpcoming": "Upcoming",
+  "calendarEventStatusOngoing": "Happening now",
+  "calendarEventStatusEnded": "Ended",
+  "calendarCreateSubtitle": "Fill in the details to add an event to the calendar",
+  "calendarCreateTitleLabel": "Title",
+  "calendarCreateTitleHint": "e.g. Community meetup",
+  "calendarCreateTitleRequired": "Please enter a title",
+  "calendarCreateAllDay": "All-day event",
+  "calendarCreateAllDayHint": "Only the date is shown, no start or end time",
+  "calendarCreateStartLabel": "Starts",
+  "calendarCreateEndLabel": "Ends",
+  "calendarCreateEndBeforeStart": "End time must be after the start time",
+  "calendarCreateDetailsSection": "Details",
+  "calendarCreateLocationHint": "Where will it take place? (optional)",
+  "calendarCreateLinkLabel": "Link",
+  "calendarCreateLinkInvalid": "Please enter a valid http(s) link",
+  "calendarCreateDescriptionHint": "What is this event about? (optional)",
+  "calendarCreateSubmit": "Create event",
+  "calendarCreateSuccess": "Event created",
+  "calendarCreateFailed": "Couldn't create the event. Please try again.",
+  "calendarCreateForbidden": "You don't have permission to create events",
+  "calendarCreateValidationFailed": "Please check the highlighted fields",
+  "commonActionCopy": "Copy",
+  "verifyRequestReasonRequired": "Please tell us why you are applying.",
+  "verifyRequestReasonRequiredHint": "A reason is required (up to {max} characters).",
+  "@verifyRequestReasonRequiredHint": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "accountProfileTitle": "Account Info",
+  "accountProfileSubtitle": "Avatar, nickname and bio",
+  "accountProfileBasicSection": "Basic Info",
+  "accountProfileReadonlySection": "Account Details",
+  "accountProfileNotSet": "Not set",
+  "accountProfileAvatarHint": "Tap the avatar to upload a new one. JPG / PNG / WebP supported.",
+  "accountProfileAvatarLocked": "Avatar changes are disabled by the administrator.",
+  "twoFactorTitle": "Two-Factor Authentication",
+  "twoFactorSubtitle": "Protect your account with an authenticator app",
+  "twoFactorStatusEnabled": "Two-factor authentication is on",
+  "twoFactorStatusEnabledHint": "You will be asked for a verification code when signing in on a new device.",
+  "twoFactorStatusDisabled": "Two-factor authentication is off",
+  "twoFactorStatusDisabledHint": "Add an extra layer of security. It only takes a minute to set up.",
+  "twoFactorDisableAction": "Turn off",
+  "twoFactorDisableNotAllowed": "The administrator requires two-factor authentication for your account, so it cannot be turned off.",
+  "twoFactorDisableTitle": "Turn off two-factor authentication?",
+  "twoFactorDisableContent": "Your account will no longer ask for a verification code at sign-in, and your backup codes will stop working. You can set it up again at any time.",
+  "twoFactorDisableConfirm": "Turn off",
+  "twoFactorDisableForbidden": "You are not allowed to turn off two-factor authentication.",
+  "twoFactorDisableFailed": "Could not turn off two-factor authentication. Please try again.",
+  "twoFactorDisabled": "Two-factor authentication has been turned off.",
+  "twoFactorBackupCodesRemaining": "{remaining} backup codes left",
+  "@twoFactorBackupCodesRemaining": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "twoFactorBackupCodesRemainingHint": "Each backup code can be used once if you lose access to your authenticator. Generate a new set before they run out.",
+  "twoFactorStepAddKey": "Add key",
+  "twoFactorStepVerify": "Verify",
+  "twoFactorStepBackup": "Backup codes",
+  "twoFactorStepDone": "Done",
+  "twoFactorAddKeyTitle": "Add the key to your authenticator app",
+  "twoFactorAddKeyIntro": "Scan the QR code with Google Authenticator, Microsoft Authenticator, 1Password or any TOTP app. Can't scan? Enter the key manually instead.",
+  "twoFactorAddKeyGenerate": "Generate key",
+  "twoFactorAddKeyNext": "I've added it, next",
+  "twoFactorQrUnavailable": "QR code is unavailable right now. Use the manual key below instead.",
+  "twoFactorSecretLabel": "Manual key",
+  "twoFactorSecretHint": "Choose \"Enter a setup key\" in your authenticator, paste this key, and make sure the type is time-based.",
+  "twoFactorSecretCopied": "Key copied to clipboard",
+  "twoFactorCodeLabel": "Verification code",
+  "twoFactorCodeHint": "6-digit code",
+  "twoFactorCodeRequired": "Enter the 6-digit code shown in your authenticator app.",
+  "twoFactorCodeIncorrect": "That code didn't match. Check the code and your device's time, then try again.",
+  "twoFactorVerifyTitle": "Verify it works",
+  "twoFactorVerifyIntro": "Enter the code your authenticator shows for CodeGrove to confirm everything is set up correctly.",
+  "twoFactorVerifyAction": "Verify and enable",
+  "twoFactorBackupWarningTitle": "Save these codes now",
+  "twoFactorBackupWarningBody": "If you lose your phone or uninstall the authenticator app, these codes are the only way to sign in. Each code works once. They will not be shown again — store them somewhere safe before continuing.",
+  "twoFactorBackupCodesTitle": "Your backup codes",
+  "twoFactorBackupCodesIntro": "Keep them somewhere only you can access, such as a password manager or a printed copy.",
+  "twoFactorBackupCodesCopyAll": "Copy all codes",
+  "twoFactorBackupCodesCopied": "Backup codes copied to clipboard",
+  "twoFactorBackupCodesEmpty": "No backup codes were returned. You can continue, but make sure your authenticator is working.",
+  "twoFactorBackupSavedConfirm": "I have saved my backup codes in a safe place",
+  "twoFactorBackupDone": "Finish",
+  "twoFactorDoneTitle": "Two-factor authentication is on",
+  "twoFactorDoneBody": "From now on, signing in on a new device will ask for a code from your authenticator app. You can turn this off at any time from this page.",
+  "twoFactorErrorUnavailable": "Two-factor authentication is not available on this forum.",
+  "twoFactorErrorForbidden": "You don't have permission to manage two-factor authentication.",
+  "twoFactorErrorNetwork": "Network error. Check your connection and try again.",
+  "twoFactorErrorUnknown": "Something went wrong. Please try again later.",
+  "twoFactorLoginTitle": "Two-factor authentication",
+  "twoFactorLoginIntro": "This account is protected. Enter the 6-digit code from your authenticator app, or one of your backup codes.",
+  "twoFactorLoginIncorrect": "That code is incorrect. Please try again.",
+  "twoFactorLoginTokenLabel": "Code",
+  "twoFactorLoginTokenHint": "6-digit code or backup code",
+  "twoFactorLoginBackupHint": "Lost your authenticator? Use a backup code instead.",
+  "twoFactorLoginConfirm": "Verify",
+  "twoFactorReconfigureTitle": "Reconfigure two-factor authentication",
+  "@twoFactorReconfigureTitle": {},
+  "twoFactorReconfigureHint": "Lost your backup codes or changed your phone? Set up a new key and you will get a fresh set of backup codes.",
+  "@twoFactorReconfigureHint": {},
+  "twoFactorReconfigureAction": "Set up again",
+  "@twoFactorReconfigureAction": {},
+  "moreSectionLinks": "Links",
+  "@moreSectionLinks": {},
+  "moreLinkOpenFailed": "Couldn't open this link. Please try again later.",
+  "@moreLinkOpenFailed": {},
+  "accountProfileEmailUnconfirmed": "Unconfirmed",
+  "@accountProfileEmailUnconfirmed": {},
+  "accountProfileEmailEditTitle": "Change Email",
+  "@accountProfileEmailEditTitle": {},
+  "accountProfileEmailEditConfirm": "Send verification",
+  "@accountProfileEmailEditConfirm": {},
+  "accountProfileEmailEditHint": "New email address",
+  "@accountProfileEmailEditHint": {},
+  "accountProfileEmailEditCurrent": "Current: {email}",
+  "@accountProfileEmailEditCurrent": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "accountProfileEmailInvalid": "Please enter a valid email address",
+  "@accountProfileEmailInvalid": {},
+  "accountProfileEmailUnchanged": "This is already your current email address",
+  "@accountProfileEmailUnchanged": {},
+  "accountProfileEmailSentTitle": "Check your inbox",
+  "@accountProfileEmailSentTitle": {},
+  "accountProfileEmailSentBody": "We sent a confirmation link to {email}. Your email address will be updated after you open that link.",
+  "@accountProfileEmailSentBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "accountProfileEmailTaken": "This email address is already in use by another account",
+  "@accountProfileEmailTaken": {},
+  "accountProfileEmailNetworkError": "Network error. Please check your connection and try again.",
+  "@accountProfileEmailNetworkError": {},
+  "accountProfileEmailForbidden": "You don't have permission to change this email address",
+  "@accountProfileEmailForbidden": {},
+  "accountProfileEmailUpdateFailed": "Couldn't change the email address. Please try again later.",
+  "@accountProfileEmailUpdateFailed": {},
+  "calendarRsvpLoginRequired": "Sign in to RSVP",
+  "@calendarRsvpLoginRequired": {},
+  "calendarRsvpNetworkError": "Network error. Your RSVP wasn't saved.",
+  "@calendarRsvpNetworkError": {},
+  "calendarRsvpFailed": "Couldn't save your RSVP. Please try again.",
+  "@calendarRsvpFailed": {},
+  "calendarRsvpGoing": "Going",
+  "@calendarRsvpGoing": {},
+  "calendarRsvpInterested": "Interested",
+  "@calendarRsvpInterested": {},
+  "calendarRsvpTapAgainToCancel": "Tap the selected button again to withdraw your RSVP.",
+  "@calendarRsvpTapAgainToCancel": {},
+  "calendarDeleteEventTitle": "Delete event",
+  "@calendarDeleteEventTitle": {},
+  "calendarDeleteEventConfirm": "Delete \"{title}\"? This can't be undone.",
+  "@calendarDeleteEventConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarDeleteEventAction": "Delete",
+  "@calendarDeleteEventAction": {},
+  "calendarDeleteEventFailed": "Couldn't delete the event. Please try again.",
+  "@calendarDeleteEventFailed": {},
+  "calendarDeleteEventSuccess": "Event deleted",
+  "@calendarDeleteEventSuccess": {},
+  "calendarEditEvent": "Edit event",
+  "@calendarEditEvent": {},
+  "calendarEditSubtitle": "Update the details of this event",
+  "@calendarEditSubtitle": {},
+  "calendarEditSubmit": "Save changes",
+  "@calendarEditSubmit": {},
+  "calendarEditSuccess": "Event updated",
+  "@calendarEditSuccess": {},
+  "calendarExportGoogle": "Google Calendar",
+  "@calendarExportGoogle": {},
+  "calendarExportIcs": "Download .ics",
+  "@calendarExportIcs": {},
+  "calendarEventRecurring": "Repeats",
+  "@calendarEventRecurring": {},
+  "calendarEventRepeatLabel": "Repeat",
+  "@calendarEventRepeatLabel": {},
+  "calendarEventInterestedLabel": "Interested",
+  "@calendarEventInterestedLabel": {},
+  "calendarEventInterestedCount": "{count} interested",
+  "@calendarEventInterestedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarRruleDaily": "Every day",
+  "@calendarRruleDaily": {},
+  "calendarRruleEveryNDays": "Every {count} days",
+  "@calendarRruleEveryNDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarRruleWeekly": "Every week",
+  "@calendarRruleWeekly": {},
+  "calendarRruleEveryNWeeks": "Every {count} weeks",
+  "@calendarRruleEveryNWeeks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarRruleWeeklyOn": "Every week on {days}",
+  "@calendarRruleWeeklyOn": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarRruleEveryNWeeksOn": "Every {count} weeks on {days}",
+  "@calendarRruleEveryNWeeksOn": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarRruleMonthly": "Every month",
+  "@calendarRruleMonthly": {},
+  "calendarRruleEveryNMonths": "Every {count} months",
+  "@calendarRruleEveryNMonths": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarRruleMonthlyOn": "Every month on {days}",
+  "@calendarRruleMonthlyOn": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarRruleEveryNMonthsOn": "Every {count} months on {days}",
+  "@calendarRruleEveryNMonthsOn": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarRruleYearly": "Every year",
+  "@calendarRruleYearly": {},
+  "calendarRruleEveryNYears": "Every {count} years",
+  "@calendarRruleEveryNYears": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarRruleCount": "{count} times",
+  "@calendarRruleCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarRruleUntil": "until {date}",
+  "@calendarRruleUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarRruleMonthDay": "day {day}",
+  "@calendarRruleMonthDay": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarRruleNthWeekday": "the {ordinal} {weekday}",
+  "@calendarRruleNthWeekday": {
+    "placeholders": {
+      "ordinal": {
+        "type": "int"
+      },
+      "weekday": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarRruleLastWeekday": "the last {weekday}",
+  "@calendarRruleLastWeekday": {
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarRruleMonday": "Monday",
+  "@calendarRruleMonday": {},
+  "calendarRruleTuesday": "Tuesday",
+  "@calendarRruleTuesday": {},
+  "calendarRruleWednesday": "Wednesday",
+  "@calendarRruleWednesday": {},
+  "calendarRruleThursday": "Thursday",
+  "@calendarRruleThursday": {},
+  "calendarRruleFriday": "Friday",
+  "@calendarRruleFriday": {},
+  "calendarRruleSaturday": "Saturday",
+  "@calendarRruleSaturday": {},
+  "calendarRruleSunday": "Sunday",
+  "@calendarRruleSunday": {},
+  "calendarViewWeek": "Week",
+  "@calendarViewWeek": {},
+  "calendarViewDay": "Day",
+  "@calendarViewDay": {},
+  "calendarPreviousPeriod": "Previous",
+  "@calendarPreviousPeriod": {},
+  "calendarNextPeriod": "Next",
+  "@calendarNextPeriod": {},
+  "calendarAllDay": "All day",
+  "@calendarAllDay": {},
+  "calendarMemoriesTitle": "On this day",
+  "@calendarMemoriesTitle": {},
+  "calendarMemoriesSubtitle": "Posts from this day in past years",
+  "@calendarMemoriesSubtitle": {},
+  "calendarMemoriesEmpty": "No memories for today yet",
+  "@calendarMemoriesEmpty": {},
+  "calendarMemoryYearsAgo": "{count, plural, =1{1 year ago} other{{count} years ago}}",
+  "@calendarMemoryYearsAgo": {"placeholders": {"count": {"type": "int"}}},
+  "calendarMemoryOpenFailed": "Couldn't open this discussion",
+  "@calendarMemoryOpenFailed": {},
+  "calendarMemoryReplies": "{count, plural, =0{No replies} =1{1 reply} other{{count} replies}}",
+  "@calendarMemoryReplies": {"placeholders": {"count": {"type": "int"}}},
+  "calendarPulseTitle": "Activity pulse",
+  "@calendarPulseTitle": {},
+  "calendarPulseLeadersTitle": "Most active",
+  "@calendarPulseLeadersTitle": {},
+  "calendarPulseLeadersEmpty": "No activity data yet",
+  "@calendarPulseLeadersEmpty": {},
+  "calendarPulseLeaderPosts": "{count, plural, =1{1 post} other{{count} posts}}",
+  "@calendarPulseLeaderPosts": {"placeholders": {"count": {"type": "int"}}},
+  "calendarPulseStreak": "{current}-day streak · best {longest}",
+  "@calendarPulseStreak": {"placeholders": {"current": {"type": "int"}, "longest": {"type": "int"}}},
+  "calendarPulseTotal": "{count, plural, =1{1 active day} other{{count} active days}}",
+  "@calendarPulseTotal": {"placeholders": {"count": {"type": "int"}}},
+  "calendarPulseMyActivity": "My activity",
+  "@calendarPulseMyActivity": {},
+  "calendarPulseMyActivityFailed": "Couldn't load your activity",
+  "@calendarPulseMyActivityFailed": {},
+  "calendarSubscribe": "Subscribe",
+  "@calendarSubscribe": {},
+  "calendarSubscribeTitle": "Subscribe to this calendar",
+  "@calendarSubscribeTitle": {},
+  "calendarSubscribeTips": "Paste this link into Google Calendar, Apple Calendar or Outlook to keep events in sync.",
+  "@calendarSubscribeTips": {},
+  "calendarSubscribeCopy": "Copy link",
+  "@calendarSubscribeCopy": {},
+  "calendarSubscribeCopied": "Subscription link copied",
+  "@calendarSubscribeCopied": {},
+  "calendarSubscribeCopyFailed": "Couldn't copy the link",
+  "@calendarSubscribeCopyFailed": {},
+  "calendarSubscribeOpen": "Open in browser",
+  "@calendarSubscribeOpen": {},
+  "calendarMemoryUntitled": "Untitled discussion",
+  "@calendarMemoryUntitled": {},
+  "calendarLeadersTitle": "Most active this week",
+  "@calendarLeadersTitle": {},
+  "calendarLeaderActivity": "{count} activities",
+  "@calendarLeaderActivity": {"placeholders": {"count": {"type": "int"}}},
+  "mediaEmbedTitle": "Media player",
+  "@mediaEmbedTitle": {},
+  "mediaEmbedHint": "The player is provided by {site}. If it doesn't load, you can open it externally.",
+  "@mediaEmbedHint": {"placeholders": {"site": {"type": "String"}}},
+  "mediaEmbedLoadFailed": "Failed to load the player",
+  "@mediaEmbedLoadFailed": {},
+  "mediaEmbedUnsupported": "The built-in player is not available on this device",
+  "@mediaEmbedUnsupported": {},
+  "mediaEmbedOpenInApp": "Open in {site} app",
+  "@mediaEmbedOpenInApp": {"placeholders": {"site": {"type": "String"}}},
+  "mediaEmbedOpenInBrowser": "Open in browser",
+  "@mediaEmbedOpenInBrowser": {},
+  "mediaEmbedOpenFailed": "Failed to open",
+  "@mediaEmbedOpenFailed": {},
+  "mediaSiteBilibili": "Bilibili",
+  "@mediaSiteBilibili": {},
+  "mediaSiteAcfun": "AcFun",
+  "@mediaSiteAcfun": {},
+  "mediaSiteQqVideo": "Tencent Video",
+  "@mediaSiteQqVideo": {},
+  "mediaSiteMusic163": "NetEase Cloud Music",
+  "@mediaSiteMusic163": {},
+  "mediaSiteIxigua": "Xigua Video",
+  "@mediaSiteIxigua": {},
+  "mediaSiteYoutube": "YouTube",
+  "@mediaSiteYoutube": {},
+  "mediaSiteVimeo": "Vimeo",
+  "@mediaSiteVimeo": {},
+  "mediaSiteGeneric": "Embedded media",
+  "@mediaSiteGeneric": {},
+  "commonActionRetry": "Retry",
+  "@commonActionRetry": {}
+}
