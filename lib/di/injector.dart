@@ -9,6 +9,7 @@ import 'package:codegrove/data/background/background_task_scheduler.dart';
 import 'package:codegrove/data/api/extensions/badge_api.dart';
 import 'package:codegrove/data/api/extensions/fof_upload_api.dart';
 import 'package:codegrove/data/api/extensions/forum_extensions_api.dart';
+import 'package:codegrove/data/api/extensions/messages_api.dart';
 import 'package:codegrove/data/api/extensions/point_system_api.dart';
 import 'package:codegrove/data/api/extensions/two_factor_api.dart';
 import 'package:codegrove/data/api/flarum_api_client.dart';
@@ -33,6 +34,7 @@ import 'package:codegrove/data/repository/local_cache_repo.dart';
 import 'package:codegrove/data/repository/notification_repo.dart';
 import 'package:codegrove/data/repository/point_system_repo.dart';
 import 'package:codegrove/data/repository/post_repo.dart';
+import 'package:codegrove/data/repository/search_repository.dart';
 import 'package:codegrove/data/repository/tag_repo.dart';
 import 'package:codegrove/data/repository/two_factor_repo.dart';
 import 'package:codegrove/data/repository/upload_repo.dart';
@@ -86,6 +88,9 @@ void setupInjector() {
   );
   getIt.registerLazySingleton<TwoFactorApi>(
     () => TwoFactorApi(getIt<FlarumApiClient>()),
+  );
+  getIt.registerLazySingleton<MessagesApi>(
+    () => MessagesApi(getIt<FlarumApiClient>()),
   );
   getIt.registerLazySingleton<TwoFactorRepository>(
     () => TwoFactorRepository(getIt<TwoFactorApi>()),
@@ -207,6 +212,14 @@ void setupInjector() {
   );
   getIt.registerLazySingleton<TagRepo>(
     () => TagRepo(getIt<TagApi>(), getIt<AppDatabase>().resourceCacheDao),
+  );
+  getIt.registerLazySingleton<SearchRepository>(
+    () => SearchRepository(
+      discussionRepo: getIt<DiscussionRepository>(),
+      postApi: getIt<PostApi>(),
+      userApi: getIt<UserApi>(),
+      messagesApi: getIt<MessagesApi>(),
+    ),
   );
   getIt.registerLazySingleton<LocalCacheRepository>(
     () => LocalCacheRepository(

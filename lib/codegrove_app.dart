@@ -8,6 +8,7 @@ import 'package:codegrove/l10n/app_localizations.dart';
 import 'package:codegrove/pages/splash/view.dart';
 import 'package:codegrove/utils/setting_util.dart';
 import 'package:codegrove/utils/storage_utils.dart';
+import 'package:codegrove/utils/system_fonts.dart';
 
 class CodeGroveApp extends StatelessWidget {
   const CodeGroveApp({super.key});
@@ -27,6 +28,9 @@ class CodeGroveApp extends StatelessWidget {
         lightAccent: customAccent?.light,
         darkAccent: customAccent?.dark,
         builder: (context, lightTheme, darkTheme) {
+          // Use the host OS's own UI font (微软雅黑 on Windows, PingFang on
+          // Apple platforms, …) instead of the engine's generic default.
+          final systemFonts = _applySystemFonts(lightTheme, darkTheme);
           return GetMaterialApp(
             title: 'CodeGrove',
             localizationsDelegates: const [
@@ -53,8 +57,8 @@ class CodeGroveApp extends StatelessWidget {
             scrollBehavior: FuiTheme.scrollBehavior,
             useInheritedMediaQuery: true,
             themeMode: SettingsUtil.currentThemeMode,
-            theme: lightTheme,
-            darkTheme: darkTheme,
+            theme: systemFonts.light,
+            darkTheme: systemFonts.dark,
             home: const SplashScreen(),
             builder: (context, child) {
               if (child == null) {
@@ -96,4 +100,32 @@ class CodeGroveApp extends StatelessWidget {
       ),
     ),
   );
+}
+
+/// Rewrites both themes so every text style resolves through the host OS's
+/// system font (and its fallback chain).
+///
+/// [ThemeData.copyWith] does not expose `fontFamily`, but that is fine: the
+/// constructor only uses it to `apply` the family onto the default text themes
+/// (see `theme_data.dart`), and Material's `Scaffold`/`Material` ancestors
+/// build `DefaultTextStyle` from `textTheme.bodyMedium`. Overriding both text
+/// themes therefore covers widgets that read `Theme.of(context).textTheme.*`
+/// *and* plain `Text` widgets that inherit from `DefaultTextStyle`.
+({ThemeData light, ThemeData dark}) _applySystemFonts(
+  ThemeData light,
+  ThemeData dark,
+) {
+  final family = SystemFonts.fontFamily;
+  final fallback = SystemFonts.fontFamilyFallback;
+  ThemeData apply(ThemeData theme) => theme.copyWith(
+    textTheme: theme.textTheme.apply(
+      fontFamily: family,
+      fontFamilyFallback: fallback,
+    ),
+    primaryTextTheme: theme.primaryTextTheme.apply(
+      fontFamily: family,
+      fontFamilyFallback: fallback,
+    ),
+  );
+  return (light: apply(light), dark: apply(dark));
 }

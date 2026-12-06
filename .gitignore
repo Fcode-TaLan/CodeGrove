@@ -68,3 +68,8 @@ symbols/
 *.ipa
 *.msix
 .workbuddy/
+
+# Ç©ÃûÃÜÔ¿£¨½ûÖ¹Ìá½»£©
+android/key.properties
+*.jks
+*.keystore
